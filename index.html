@@ -3,7 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Exam-1</title>
+    <meta
+      name="description"
+      content="EliteHomes - find, buy, sell, rent and invest in premium properties."
+    />
+    <title>EliteHomes | Find Your Dream Home</title>
     <link rel="stylesheet" href="./Styles/all.min.css" />
     <link rel="stylesheet" href="./Styles/bootstrap.min.css" />
     <link rel="stylesheet" href="./Styles/main.css" />
@@ -14,13 +18,10 @@
         class="navbar bg-white navbar-expand-lg fixed-top p-3"
         aria-label="Main navigation"
       >
-        <div class="container-fluid align-content-center">
-          <a
-            href="#home"
-            class="navbar-brand fw-bold fs-3 text-dark text-decoration-none"
+        <div class="container-fluid">
+          <a href="#home" class="navbar-brand fw-bold fs-3 text-dark"
+            >EliteHomes</a
           >
-            EliteHomes
-          </a>
           <button
             class="navbar-toggler"
             type="button"
@@ -30,9 +31,8 @@
             aria-expanded="false"
             aria-label="Toggle navigation"
           >
-            <span class="navbar-toggler-icon"></span>
+            <span class="navbar-toggler-icon"> </span>
           </button>
-
           <div
             class="collapse navbar-collapse justify-content-end"
             id="navMain"
@@ -40,558 +40,418 @@
             <ul class="navbar-nav align-items-center gap-1">
               <li class="nav-item position-relative">
                 <a
-                  class="nav-link active nav-line-2 nav-col"
+                  class="nav-link nav-line active text-purple"
                   aria-current="page"
                   href="#home"
                   >Home</a
                 >
               </li>
-
-              <!-- Mega Dropdown -->
               <li class="nav-item dropdown position-relative">
                 <a
-                  class="nav-link dropdown-toggle nav-line-2"
+                  class="nav-link nav-line dropdown-toggle"
                   href="#featured"
                   data-bs-toggle="dropdown"
                   data-bs-auto-close="outside"
-                >
-                  Properties <i class="fa-solid fa-chevron-down fa-xs ms-1"></i>
+                  >Properties
+                  <i class="fa-solid fa-chevron-down fa-xs ms-1"> </i>
                 </a>
                 <div
                   class="dropdown-menu mega-menu overflow-y-auto border-0 rounded-4 p-4"
                 >
                   <div class="row g-4">
-                    <!-- Featured -->
                     <div class="col-12 col-sm-6 col-lg-3">
-                      <p
-                        class="mega-section-title fs-6 fw-bold text-uppercase text-secondary fs-6"
-                      >
+                      <p class="fw-bold text-uppercase text-secondary">
                         Featured Properties
                       </p>
                       <a
-                        class="mega-prop-card d-flex align-items-center gap-2 text-decoration-none text-dark rounded-3 p-2"
+                        class="mega-link d-flex align-items-center gap-2 text-decoration-none text-dark rounded-3 p-2"
                         href="#featured"
                       >
                         <img
                           src="./Images/luxury-villa.jpeg"
-                          class="mega-prop-img flex-shrink-0 rounded-2"
+                          class="mega-thumb flex-shrink-0 rounded-2"
                           alt="Luxury Villa"
                         />
                         <span class="d-flex flex-column">
-                          <span class="fw-semibold fs-6">Luxury Villa</span>
-                          <span
-                            class="text-secondary"
-                            style="font-size: 0.78rem"
+                          <span class="fw-semibold">Luxury Villa</span>
+                          <span class="text-secondary small"
                             >$2.5M &bull; 5 beds &bull; 4 baths</span
                           >
                         </span>
                       </a>
                       <a
-                        class="mega-prop-card d-flex align-items-center gap-2 text-decoration-none text-dark rounded-3 p-2"
+                        class="mega-link d-flex align-items-center gap-2 text-decoration-none text-dark rounded-3 p-2"
                         href="#featured"
                       >
                         <img
                           src="./Images/modern-apartment.jpeg"
-                          class="mega-prop-img flex-shrink-0 rounded-2"
-                          alt="Modern Apartment"
+                          class="mega-thumb flex-shrink-0 rounded-2"
+                          alt="Downtown Penthouse"
                         />
                         <span class="d-flex flex-column">
-                          <span class="fw-semibold fs-6"
-                            >Downtown Penthouse</span
-                          >
-                          <span
-                            class="text-secondary"
-                            style="font-size: 0.78rem"
+                          <span class="fw-semibold">Downtown Penthouse</span>
+                          <span class="text-secondary small"
                             >$1.4M &bull; 3 beds &bull; 2.5 baths</span
                           >
                         </span>
                       </a>
                     </div>
-
-                    <!-- Types -->
                     <div class="col-12 col-sm-6 col-lg-3">
-                      <p
-                        class="mega-section-title fs-6 fw-bold text-uppercase text-secondary fs-6"
-                      >
+                      <p class="fw-bold text-uppercase text-secondary">
                         Property Types
                       </p>
                       <a
-                        class="mega-type-link fs-6 d-flex align-items-center gap-2 text-decoration-none text-dark rounded-3 p-2"
+                        class="mega-link d-flex align-items-center gap-2 text-decoration-none text-dark rounded-3 p-2"
                         href="#featured"
                       >
-                        <i
-                          class="fa-solid text-secondary fa-house text-purple"
-                        ></i>
-                        Single Family Homes
-                      </a>
+                        <i class="fa-solid fa-house text-secondary"> </i>Single
+                        Family Homes</a
+                      >
                       <a
-                        class="mega-type-link fs-6 d-flex align-items-center gap-2 text-decoration-none text-dark rounded-3 p-2"
+                        class="mega-link d-flex align-items-center gap-2 text-decoration-none text-dark rounded-3 p-2"
                         href="#featured"
                       >
-                        <i
-                          class="fa-solid text-secondary fa-building text-purple"
-                        ></i>
-                        Apartments
-                      </a>
+                        <i class="fa-solid fa-building text-secondary"> </i
+                        >Apartments</a
+                      >
                       <a
-                        class="mega-type-link fs-6 d-flex align-items-center gap-2 text-decoration-none text-dark rounded-3 p-2"
+                        class="mega-link d-flex align-items-center gap-2 text-decoration-none text-dark rounded-3 p-2"
                         href="#featured"
                       >
-                        <i
-                          class="fa-solid text-secondary fa-city text-purple"
-                        ></i>
-                        Condominiums
-                      </a>
+                        <i class="fa-solid fa-city text-secondary"> </i
+                        >Condominiums</a
+                      >
                       <a
-                        class="mega-type-link fs-6 d-flex align-items-center gap-2 text-decoration-none text-dark rounded-3 p-2"
+                        class="mega-link d-flex align-items-center gap-2 text-decoration-none text-dark rounded-3 p-2"
                         href="#featured"
                       >
-                        <i
-                          class="fa-solid text-secondary fa-store text-purple"
-                        ></i>
-                        Commercial
-                      </a>
+                        <i class="fa-solid fa-store text-secondary"> </i
+                        >Commercial</a
+                      >
                       <a
-                        class="mega-type-link fs-6 d-flex align-items-center gap-2 text-decoration-none text-dark rounded-3 p-2"
+                        class="mega-link d-flex align-items-center gap-2 text-decoration-none text-dark rounded-3 p-2"
                         href="#featured"
                       >
-                        <i
-                          class="fa-solid text-secondary fa-tree text-purple"
-                        ></i>
-                        Land &amp; Lots
-                      </a>
+                        <i class="fa-solid fa-tree text-secondary"> </i>Land
+                        &amp; Lots</a
+                      >
                     </div>
-
-                    <!-- Locations -->
                     <div class="col-12 col-sm-6 col-lg-3">
-                      <p
-                        class="mega-section-title fs-6 fw-bold text-uppercase text-secondary fs-6"
-                      >
+                      <p class="fw-bold text-uppercase text-secondary">
                         Popular Locations
                       </p>
                       <a
-                        class="mega-location-card d-block rounded-3 mb-2 position-relative overflow-hidden text-decoration-none"
+                        class="mega-location d-block rounded-3 mb-2 position-relative overflow-hidden text-decoration-none"
                         href="#featured"
                       >
                         <img
                           src="./Images/new-york.jpeg"
-                          class="w-100 h-100 mega-location-img"
+                          class="w-100 h-100"
                           alt="New York skyline"
                         />
                         <span
-                          class="mega-location-overlay position-absolute d-flex flex-column justify-content-center"
+                          class="position-absolute d-flex flex-column justify-content-center text-white"
                         >
-                          <span class="text-white fw-bold fs-6">New York</span>
-                          <span
-                            class="text-white"
-                            style="font-size: 0.75rem; opacity: 0.85"
-                            >2,145 Properties</span
-                          >
+                          <strong>New York</strong>
+                          <small>2,145 Properties</small>
                         </span>
                       </a>
                       <a
-                        class="mega-location-card d-block rounded-3 mb-2 position-relative overflow-hidden text-decoration-none"
+                        class="mega-location d-block rounded-3 mb-2 position-relative overflow-hidden text-decoration-none"
                         href="#featured"
                       >
                         <img
                           src="./Images/los-angeles.jpeg"
-                          class="w-100 h-100 mega-location-img"
+                          class="w-100 h-100"
                           alt="Los Angeles skyline"
                         />
                         <span
-                          class="mega-location-overlay position-absolute d-flex flex-column justify-content-center"
+                          class="position-absolute d-flex flex-column justify-content-center text-white"
                         >
-                          <span class="text-white fw-bold fs-6"
-                            >Los Angeles</span
-                          >
-                          <span
-                            class="text-white"
-                            style="font-size: 0.75rem; opacity: 0.85"
-                            >1,873 Properties</span
-                          >
+                          <strong>Los Angeles</strong>
+                          <small>1,873 Properties</small>
                         </span>
                       </a>
                       <a
-                        class="mega-location-card d-block rounded-3 position-relative overflow-hidden text-decoration-none"
+                        class="mega-location d-block rounded-3 mb-2 position-relative overflow-hidden text-decoration-none"
                         href="#featured"
                       >
                         <img
                           src="./Images/miami.jpeg"
-                          class="w-100 h-100 mega-location-img"
+                          class="w-100 h-100"
                           alt="Miami skyline"
                         />
                         <span
-                          class="mega-location-overlay position-absolute d-flex flex-column justify-content-center"
+                          class="position-absolute d-flex flex-column justify-content-center text-white"
                         >
-                          <span class="text-white fw-bold fs-6">Miami</span>
-                          <span
-                            class="text-white"
-                            style="font-size: 0.75rem; opacity: 0.85"
-                            >1,526 Properties</span
-                          >
+                          <strong>Miami</strong>
+                          <small>1,526 Properties</small>
                         </span>
                       </a>
                     </div>
-
-                    <!-- Resources -->
                     <div class="col-12 col-sm-6 col-lg-3">
-                      <p
-                        class="mega-section-title fs-6 fw-bold text-uppercase text-secondary fs-6"
-                      >
+                      <p class="fw-bold text-uppercase text-secondary">
                         Resources
                       </p>
                       <a
-                        class="mega-resource-link border border-1 border-secondary mb-3 d-flex gap-2 align-items-start text-decoration-none text-dark rounded-3 p-3"
+                        class="mega-resource t1 d-flex gap-2 align-items-start border border-secondary rounded-3 p-3 mb-3 text-decoration-none text-dark"
                         href="#faq"
                       >
                         <span
-                          class="mega-res-icon mega-res-icon-1 p-3 rounded-circle d-flex align-items-center justify-content-center flex-shrink-0"
-                          ><i class="fa-solid fa-book-open"></i
-                        ></span>
+                          class="mega-icon bg-soft text-accent p-3 rounded-circle d-flex align-items-center justify-content-center flex-shrink-0"
+                        >
+                          <i class="fa-solid fa-book-open"> </i>
+                        </span>
                         <span class="d-flex flex-column">
-                          <strong class="fs-6">Buying Guide</strong>
-                          <span
-                            class="text-secondary"
-                            style="font-size: 0.78rem"
+                          <strong>Buying Guide</strong>
+                          <span class="text-secondary small"
                             >Essential tips for first-time homebuyers</span
                           >
-                          <span
-                            class="text-purple fw-semibold"
-                            style="font-size: 0.77rem"
-                            >Learn More
-                            <i class="mega-icon-row fa-solid fa-arrow-right"></i
-                          ></span>
+                          <span class="text-purple fw-semibold small"
+                            >Learn More <i class="fa-solid fa-arrow-right"> </i>
+                          </span>
                         </span>
                       </a>
                       <a
-                        class="mega-resource-link border border-1 border-secondary mb-3 d-flex gap-2 align-items-start text-decoration-none text-dark rounded-3 p-3"
+                        class="mega-resource t2 d-flex gap-2 align-items-start border border-secondary rounded-3 p-3 mb-3 text-decoration-none text-dark"
                         href="#services"
                       >
                         <span
-                          class="mega-res-icon mega-res-icon-2 p-3 rounded-circle d-flex align-items-center justify-content-center flex-shrink-0"
-                          ><i class="fa-solid fa-chart-line"></i
-                        ></span>
+                          class="mega-icon bg-soft text-accent p-3 rounded-circle d-flex align-items-center justify-content-center flex-shrink-0"
+                        >
+                          <i class="fa-solid fa-chart-line"> </i>
+                        </span>
                         <span class="d-flex flex-column">
-                          <strong class="fs-6">Investment Tips</strong>
-                          <span
-                            class="text-secondary"
-                            style="font-size: 0.78rem"
+                          <strong>Investment Tips</strong>
+                          <span class="text-secondary small"
                             >Smart strategies for property investment</span
                           >
-                          <span
-                            class="text-purple fw-semibold"
-                            style="font-size: 0.77rem"
-                            >Learn More
-                            <i class="mega-icon-row fa-solid fa-arrow-right"></i
-                          ></span>
+                          <span class="text-purple fw-semibold small"
+                            >Learn More <i class="fa-solid fa-arrow-right"> </i>
+                          </span>
                         </span>
                       </a>
                       <a
-                        class="mega-resource-link border border-1 border-secondary mb-3 d-flex gap-2 align-items-start text-decoration-none text-dark rounded-3 p-3"
+                        class="mega-resource t3 d-flex gap-2 align-items-start border border-secondary rounded-3 p-3 mb-3 text-decoration-none text-dark"
                         href="#testimonials"
                       >
                         <span
-                          class="mega-res-icon mega-res-icon-3 p-3 rounded-circle d-flex align-items-center justify-content-center flex-shrink-0"
-                          ><i class="fa-solid fa-file-lines"></i
-                        ></span>
+                          class="mega-icon bg-soft text-accent p-3 rounded-circle d-flex align-items-center justify-content-center flex-shrink-0"
+                        >
+                          <i class="fa-solid fa-file-lines"> </i>
+                        </span>
                         <span class="d-flex flex-column">
-                          <strong class="fs-6">Market Reports</strong>
-                          <span
-                            class="text-secondary"
-                            style="font-size: 0.78rem"
+                          <strong>Market Reports</strong>
+                          <span class="text-secondary small"
                             >In-depth analysis of market trends</span
                           >
-                          <span
-                            class="text-purple fw-semibold"
-                            style="font-size: 0.77rem"
-                            >Learn More
-                            <i class="mega-icon-row fa-solid fa-arrow-right"></i
-                          ></span>
+                          <span class="text-purple fw-semibold small"
+                            >Learn More <i class="fa-solid fa-arrow-right"> </i>
+                          </span>
                         </span>
                       </a>
                     </div>
                   </div>
                 </div>
               </li>
-
               <li class="nav-item position-relative">
-                <a class="nav-link fw-bold nav-line-2" href="#services"
+                <a class="nav-link nav-line fw-bold" href="#services"
                   >Services</a
                 >
               </li>
               <li class="nav-item position-relative">
-                <a class="nav-link fw-bold nav-line-2" href="#testimonials"
+                <a class="nav-link nav-line fw-bold" href="#testimonials"
                   >Testimonials</a
                 >
               </li>
               <li class="nav-item position-relative">
-                <a class="nav-link fw-bold nav-line-2" href="#faq">FAQ</a>
+                <a class="nav-link nav-line fw-bold" href="#faq">FAQ</a>
               </li>
               <li class="nav-item position-relative">
-                <a class="nav-link fw-bold nav-line-2" href="#contact"
-                  >Contact</a
-                >
+                <a class="nav-link nav-line fw-bold" href="#contact">Contact</a>
               </li>
             </ul>
           </div>
         </div>
       </nav>
     </header>
-
     <main>
-      <section
-        id="home"
-        class="hero p-5 hero-img"
-        aria-labelledby="hero-heading"
-      >
-        <div class="container">
-          <div class="text-center">
-            <h1
-              id="hero-heading"
-              class="text-white fw-bolder mb-4 section-title-gradient mt-5"
+      <section id="home" class="hero-bg p-5" aria-labelledby="home-h">
+        <div class="container text-center">
+          <h1 id="home-h" class="section-title text-white fw-bolder mb-4 mt-5">
+            Find Your Dream Home
+          </h1>
+          <p class="hero-text mx-auto mb-5 text-white fs-5">
+            Discover exceptional properties in prime locations. From modern
+            condos to luxury estates, we help you find the perfect place to call
+            home.
+          </p>
+          <article class="search-card bg-white rounded-3 p-3 p-md-5 mx-auto">
+            <div class="row g-3 mb-3">
+              <div class="col-12 col-lg-4">
+                <label for="location" class="mb-2 field-label">Location</label>
+                <input
+                  id="location"
+                  type="text"
+                  class="form-control field"
+                  placeholder="Enter city, neighborhood, or ZIP code"
+                />
+              </div>
+              <div class="col-12 col-lg-4">
+                <label for="prop-type" class="mb-2 field-label"
+                  >Property Type</label
+                >
+                <select id="prop-type" class="form-select field">
+                  <option>All Types</option>
+                  <option>House</option>
+                  <option>Apartment</option>
+                  <option>Condo</option>
+                  <option>Townhouse</option>
+                </select>
+              </div>
+              <div class="col-12 col-lg-4">
+                <label for="price-range" class="mb-2 field-label"
+                  >Price Range</label
+                >
+                <select id="price-range" class="form-select field">
+                  <option>Any Price</option>
+                  <option>$0 - $500K</option>
+                  <option>$500K - $1M</option>
+                  <option>$1M - $2M</option>
+                  <option>$2M+</option>
+                </select>
+              </div>
+            </div>
+            <div class="row g-3 mb-3">
+              <div class="col-6 col-lg-3">
+                <label for="bedrooms" class="mb-2 field-label">Bedrooms</label>
+                <select id="bedrooms" class="form-select field">
+                  <option>Any</option>
+                  <option>1+</option>
+                  <option>2+</option>
+                  <option>3+</option>
+                  <option>4+</option>
+                  <option>5+</option>
+                </select>
+              </div>
+              <div class="col-6 col-lg-3">
+                <label for="bathrooms" class="mb-2 field-label"
+                  >Bathrooms</label
+                >
+                <select id="bathrooms" class="form-select field">
+                  <option>Any</option>
+                  <option>1+</option>
+                  <option>2+</option>
+                  <option>3+</option>
+                  <option>4+</option>
+                </select>
+              </div>
+              <div class="col-6 col-lg-3">
+                <label for="min-sqft" class="mb-2 field-label">Min Sq Ft</label>
+                <input
+                  id="min-sqft"
+                  type="number"
+                  class="form-control field"
+                  placeholder="1,000"
+                />
+              </div>
+              <div class="col-6 col-lg-3">
+                <label for="max-sqft" class="mb-2 field-label">Max Sq Ft</label>
+                <input
+                  id="max-sqft"
+                  type="number"
+                  class="form-control field"
+                  placeholder="5,000"
+                />
+              </div>
+            </div>
+            <button
+              type="button"
+              class="btn btn-search text-white border-0 rounded-3 p-3 fw-bold w-100"
             >
-              Find Your Dream Home
-            </h1>
-            <p class="m-auto mb-5 text-white fs-5 w-100 w-md-75 w-lg-50">
-              Discover exceptional properties in prime locations. From modern
-              condos to luxury estates, we help you find the perfect place to
-              call home.
-            </p>
-
-            <!-- Search Card -->
-            <article class="bg-white rounded-3 p-3 p-md-5 search-card mx-auto">
-              <div class="row g-3 mb-3">
-                <div class="col-md-4">
-                  <label
-                    for="location"
-                    class="mb-3 fs-6 fw-semibold text-secondary"
-                  >
-                    Location
-                  </label>
-                  <div class="input-group">
-                    <input
-                      id="location"
-                      type="text"
-                      class="form-control search-input border border-2 border-secondary rounded-3 p-3 fs-6"
-                      placeholder="Enter city, neighborhood, or ZIP code"
-                    />
-                  </div>
-                </div>
-                <div class="col-md-4">
-                  <label
-                    for="prop-type"
-                    class="mb-3 fs-6 fw-semibold text-secondary"
-                  >
-                    Property Type
-                  </label>
-                  <select
-                    id="prop-type"
-                    class="form-select search-select border border-2 border-secondary rounded-3 p-3 fs-6"
-                  >
-                    <option>All Types</option>
-                    <option>House</option>
-                    <option>Apartment</option>
-                    <option>Condo</option>
-                    <option>Townhouse</option>
-                  </select>
-                </div>
-                <div class="col-md-4">
-                  <label
-                    for="price-range"
-                    class="mb-3 fs-6 fw-semibold text-secondary"
-                  >
-                    Price Range
-                  </label>
-                  <select
-                    id="price-range"
-                    class="form-select search-select border border-2 border-secondary rounded-3 p-3 fs-6"
-                  >
-                    <option>Any Price</option>
-                    <option>$0 - $500K</option>
-                    <option>$500K – $1M</option>
-                    <option>$1M – $2M</option>
-                    <option>$2M+</option>
-                  </select>
-                </div>
+              <i class="fa-solid fa-magnifying-glass me-2"> </i>Search
+              Properties
+            </button>
+          </article>
+          <aside class="mt-5 pt-4" aria-label="Company statistics">
+            <div class="row justify-content-center g-4">
+              <div class="col-6 col-lg-3 text-white">
+                <strong class="fs-3 d-block">15,000+</strong>
+                <span>Active Listings</span>
               </div>
-
-              <div class="row g-3 mb-3">
-                <div class="col-md-3">
-                  <label
-                    for="bedrooms"
-                    class="mb-3 fs-6 fw-semibold text-secondary"
-                  >
-                    Bedrooms
-                  </label>
-                  <select
-                    id="bedrooms"
-                    class="form-select search-select border border-2 border-secondary rounded-3 p-3 fs-6"
-                  >
-                    <option>Any</option>
-                    <option>1+</option>
-                    <option>2+</option>
-                    <option>3+</option>
-                    <option>4+</option>
-                    <option>5+</option>
-                  </select>
-                </div>
-                <div class="col-md-3">
-                  <label
-                    for="bathrooms"
-                    class="mb-3 fs-6 fw-semibold text-secondary"
-                  >
-                    Bathrooms
-                  </label>
-                  <select
-                    id="bathrooms"
-                    class="form-select search-select border border-2 border-secondary rounded-3 p-3 fs-6"
-                  >
-                    <option>Any</option>
-                    <option>1+</option>
-                    <option>2+</option>
-                    <option>3+</option>
-                    <option>4+</option>
-                  </select>
-                </div>
-                <div class="col-md-3">
-                  <label
-                    for="min-sqft"
-                    class="mb-3 fs-6 fw-semibold text-secondary"
-                  >
-                    Min Sq Ft
-                  </label>
-                  <input
-                    id="min-sqft"
-                    type="number"
-                    class="form-control search-input border border-2 border-secondary rounded-3 p-3 fs-6"
-                    placeholder="1,000"
-                  />
-                </div>
-                <div class="col-md-3">
-                  <label
-                    for="max-sqft"
-                    class="mb-3 fs-6 fw-semibold text-secondary"
-                  >
-                    Max Sq Ft
-                  </label>
-                  <input
-                    id="max-sqft"
-                    type="number"
-                    class="form-control search-input border border-2 border-secondary rounded-3 p-3 fs-6"
-                    placeholder="5,000"
-                  />
-                </div>
+              <div class="col-6 col-lg-3 text-white">
+                <strong class="fs-3 d-block">98%</strong>
+                <span>Client Satisfaction</span>
               </div>
-
-              <button
-                type="button"
-                class="btn btn-search btn-search-1 text-white border-0 rounded-3 p-3 fw-bold fs-6 w-100"
-              >
-                <i class="fa-solid fa-magnifying-glass me-2"></i>Search
-                Properties
-              </button>
-            </article>
-
-            <!-- Stats Bar -->
-            <aside class="mt-5 pt-4" aria-label="Company statistics">
-              <div class="w-100 w-md-75 m-auto row justify-content-center g-4">
-                <div class="col-6 col-md-3 text-white text-center">
-                  <strong class="fs-3 fw-bold d-block">15,000+</strong>
-                  <span class="stat-label text-white mt-2"
-                    >Active Listings</span
-                  >
-                </div>
-                <div class="col-6 col-md-3 text-white text-center">
-                  <strong class="fs-3 fw-bold d-block">98%</strong>
-                  <span class="stat-label text-white mt-2"
-                    >Client Satisfaction</span
-                  >
-                </div>
-                <div class="col-6 col-md-3 text-white text-center">
-                  <strong class="fs-3 fw-bold d-block">500+</strong>
-                  <span class="stat-label text-white mt-2">Expert Agents</span>
-                </div>
-                <div class="col-6 col-md-3 text-white text-center">
-                  <strong class="fs-3 fw-bold d-block">25</strong>
-                  <span class="stat-label text-white mt-2"
-                    >Years Experience</span
-                  >
-                </div>
+              <div class="col-6 col-lg-3 text-white">
+                <strong class="fs-3 d-block">500+</strong>
+                <span>Expert Agents</span>
               </div>
-            </aside>
-          </div>
+              <div class="col-6 col-lg-3 text-white">
+                <strong class="fs-3 d-block">25</strong>
+                <span>Years Experience</span>
+              </div>
+            </div>
+          </aside>
         </div>
       </section>
-
-      <!-- ══════════ FEATURED PROPERTIES ══════════ -->
-
-      <section
-        id="featured"
-        class="py-5 featured-section"
-        aria-labelledby="featured-heading"
-      >
-        <div class="container-fluid">
+      <section id="featured" class="bg-gray py-5" aria-labelledby="premium-h">
+        <div class="container">
           <div class="text-center mb-5">
-            <span
-              class="section-pill pt-1 pb-1 pe-4 ps-4 rounded-5 fw-bold fs-6 mt-4 mx-auto"
+            <span class="section-pill px-4 py-1 rounded-5 mt-4"
               >Premium Collection</span
             >
             <h2
-              id="featured-heading"
-              class="section-title-gradient liner-color fw-bold mt-4"
+              id="premium-h"
+              class="section-title title-gradient fw-bold mt-4"
             >
               Featured Properties
             </h2>
-            <p
-              class="section-subtitle text-secondary fs-5 fw-medium mx-auto w-100 w-md-75 w-lg-50"
-            >
+            <p class="section-sub text-secondary fw-medium mx-auto">
               Discover our handpicked selection of premium properties in the
               most desirable locations
             </p>
           </div>
-
           <div class="row g-4">
-            <!-- Card 1 -->
-            <div class="col-md-4">
+            <div class="col-12 col-lg-4">
               <article
-                class="property-card proper-card bg-white overflow-hidden rounded-4"
+                class="property-card t1 bg-white overflow-hidden rounded-4"
               >
                 <div class="position-relative overflow-hidden">
                   <span
-                    class="property-flag position-absolute text-white pe-3 ps-3 pb-1 pt-1 fw-medium rounded-5 property-flag-1 z-1"
+                    class="property-flag bg-accent position-absolute text-white px-2 py-1 fw-medium rounded-5 z-1"
                     >Featured</span
                   >
                   <button
                     type="button"
-                    class="favorite-btn z-1 position-absolute rounded-circle border-0 bg-white text-secondary"
+                    class="favorite-btn position-absolute z-1 rounded-circle border-0 bg-white text-secondary"
                     aria-label="Save property"
                   >
-                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-heart"> </i>
                   </button>
                   <img
                     src="./Images/featured-properties-img-1.png"
-                    class="property-card-img w-100 d-block"
-                    alt="Modern Luxury Estate in Beverly Hills"
+                    class="cover w-100 d-block"
+                    alt="Modern Luxury Estate"
                   />
                   <span
-                    class="photo-count me-3 position-absolute text-white fw-bold pe-2 ps-2 pt-1 pb-1 rounded-4"
-                    ><i class="fa-solid fa-camera"></i> 24 Photos</span
+                    class="photo-count position-absolute text-white fw-medium px-2 py-1 rounded-4"
+                  >
+                    <i class="fa-solid fa-camera"> </i> 24 Photos</span
                   >
                 </div>
                 <div class="p-3">
-                  <div
-                    class="d-flex justify-content-between align-items-start text-center"
-                  >
-                    <p class="property-price fw-bold fs-3 mb-1">$2,850,000</p>
-                    <span class="price-per-sqft text-secondary fw-medium pt-2"
+                  <div class="d-flex justify-content-between align-items-start">
+                    <p class="text-purple fw-bold fs-3 mb-1">$2,850,000</p>
+                    <span class="small-text text-secondary fw-medium pt-2"
                       >Price per sq ft: $425</span
                     >
                   </div>
-                  <p class="property-meta-line text-secondary fw-medium mt-3">
+                  <p class="small-text text-secondary fw-medium mt-3">
                     4 beds &bull; 3.5 baths &bull; 6,720 sqft
                   </p>
-                  <h3 class="fw-semibold mb-1 fs-6">Modern Luxury Estate</h3>
-                  <p class="property-address text-secondary mb-3">
+                  <h3 class="fw-medium fs-6 mb-1">Modern Luxury Estate</h3>
+                  <p class="small-text text-secondary mb-3">
                     1234 Beverly Hills Drive, Beverly Hills, CA 90210
                   </p>
                   <div
@@ -603,59 +463,56 @@
                         alt="John Mitchell"
                         class="agent-avatar rounded-circle"
                       />
-                      <span class="agent-name fw-medium">John Mitchell</span>
+                      <span class="small-text fw-medium">John Mitchell</span>
                     </div>
                     <a
                       href="#"
-                      class="btn btn-schedule-tour fw-medium rounded-2 pe-3 ps-3 pt-1 pb-1 border-0"
+                      class="btn btn-tour fw-medium px-3 py-1 border-0"
                       >Schedule Tour</a
                     >
                   </div>
                 </div>
               </article>
             </div>
-
-            <!-- Card 2 -->
-            <div class="col-md-4">
+            <div class="col-12 col-lg-4">
               <article
-                class="property-card proper-card bg-white overflow-hidden rounded-4"
+                class="property-card t2 bg-white overflow-hidden rounded-4"
               >
                 <div class="position-relative overflow-hidden">
                   <span
-                    class="property-flag position-absolute text-white pe-3 ps-3 pb-1 pt-1 fw-medium rounded-5 property-flag-2 z-1"
+                    class="property-flag bg-accent position-absolute text-white px-2 py-1 fw-medium rounded-5 z-1"
                     >New Listing</span
                   >
                   <button
                     type="button"
-                    class="favorite-btn z-1 position-absolute rounded-circle border-0 bg-white text-secondary"
+                    class="favorite-btn position-absolute z-1 rounded-circle border-0 bg-white text-secondary"
                     aria-label="Save property"
                   >
-                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-heart"> </i>
                   </button>
                   <img
                     src="./Images/featured-properties-img-2.png"
-                    class="property-card-img w-100 d-block"
-                    alt="Modern Luxury Estate in Beverly Hills"
+                    class="cover w-100 d-block"
+                    alt="Downtown Penthouse"
                   />
                   <span
-                    class="photo-count me-3 position-absolute text-white fw-bold pe-2 ps-2 pt-1 pb-1 rounded-4"
-                    ><i class="fa-solid fa-camera"></i> 18 Photos</span
+                    class="photo-count position-absolute text-white fw-medium px-2 py-1 rounded-4"
+                  >
+                    <i class="fa-solid fa-camera"> </i> 18 Photos</span
                   >
                 </div>
                 <div class="p-3">
-                  <div
-                    class="d-flex justify-content-between align-items-start text-center"
-                  >
-                    <p class="property-price fw-bold fs-3 mb-1">$1,425,000</p>
-                    <span class="price-per-sqft text-secondary fw-medium pt-2"
+                  <div class="d-flex justify-content-between align-items-start">
+                    <p class="text-purple fw-bold fs-3 mb-1">$1,425,000</p>
+                    <span class="small-text text-secondary fw-medium pt-2"
                       >Price per sq ft: $650</span
                     >
                   </div>
-                  <p class="property-meta-line text-secondary fw-medium mt-3">
+                  <p class="small-text text-secondary fw-medium mt-3">
                     3 beds &bull; 2.5 baths &bull; 2,192 sqft
                   </p>
-                  <h3 class="fw-semibold mb-1 fs-6">Downtown Penthouse</h3>
-                  <p class="property-address text-secondary mb-3">
+                  <h3 class="fw-medium fs-6 mb-1">Downtown Penthouse</h3>
+                  <p class="small-text text-secondary mb-3">
                     789 Metropolitan Ave, New York, NY 10001
                   </p>
                   <div
@@ -664,62 +521,59 @@
                     <div class="d-flex align-items-center gap-1">
                       <img
                         src="./Images/avatar-6.jpg"
-                        alt="John Mitchell"
+                        alt="Emily Rodriguez"
                         class="agent-avatar rounded-circle"
                       />
-                      <span class="agent-name fw-medium">Emily Rodriguez</span>
+                      <span class="small-text fw-medium">Emily Rodriguez</span>
                     </div>
                     <a
                       href="#"
-                      class="btn btn-schedule-tour fw-medium rounded-2 pe-3 ps-3 pt-1 pb-1 border-0"
+                      class="btn btn-tour fw-medium px-3 py-1 border-0"
                       >Schedule Tour</a
                     >
                   </div>
                 </div>
               </article>
             </div>
-
-            <!-- Card 3 -->
-            <div class="col-md-4">
+            <div class="col-12 col-lg-4">
               <article
-                class="property-card proper-card bg-white overflow-hidden rounded-4"
+                class="property-card t7 bg-white overflow-hidden rounded-4"
               >
                 <div class="position-relative overflow-hidden">
                   <span
-                    class="property-flag position-absolute text-white pe-3 ps-3 pb-1 pt-1 fw-medium rounded-5 property-flag-3 z-1"
+                    class="property-flag bg-accent position-absolute text-white px-2 py-1 fw-medium rounded-5 z-1"
                     >Price Drop</span
                   >
                   <button
                     type="button"
-                    class="favorite-btn z-1 position-absolute rounded-circle border-0 bg-white text-secondary"
+                    class="favorite-btn position-absolute z-1 rounded-circle border-0 bg-white text-secondary"
                     aria-label="Save property"
                   >
-                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-heart"> </i>
                   </button>
                   <img
                     src="./Images/featured-properties-img-3.png"
-                    class="property-card-img w-100 d-block"
-                    alt="Modern Luxury Estate in Beverly Hills"
+                    class="cover w-100 d-block"
+                    alt="Family Suburban Home"
                   />
                   <span
-                    class="photo-count me-3 position-absolute text-white fw-bold pe-2 ps-2 pt-1 pb-1 rounded-4"
-                    ><i class="fa-solid fa-camera"></i> 32 Photos</span
+                    class="photo-count position-absolute text-white fw-medium px-2 py-1 rounded-4"
+                  >
+                    <i class="fa-solid fa-camera"> </i> 32 Photos</span
                   >
                 </div>
                 <div class="p-3">
-                  <div
-                    class="d-flex justify-content-between align-items-start text-center"
-                  >
-                    <p class="property-price fw-bold fs-3 mb-1">$875,000</p>
-                    <del class="price-per-sqft text-secondary fw-medium pt-2"
-                      >$925,000</del
-                    >
+                  <div class="d-flex justify-content-between align-items-start">
+                    <p class="text-purple fw-bold fs-3 mb-1">$875,000</p>
+                    <span class="small-text text-secondary fw-medium pt-2">
+                      <del>$925,000</del>
+                    </span>
                   </div>
-                  <p class="property-meta-line text-secondary fw-medium mt-3">
+                  <p class="small-text text-secondary fw-medium mt-3">
                     5 beds &bull; 4 baths &bull; 3,845 sqft
                   </p>
-                  <h3 class="fw-semibold mb-1 fs-6">Family Suburban Home</h3>
-                  <p class="property-address text-secondary mb-3">
+                  <h3 class="fw-medium fs-6 mb-1">Family Suburban Home</h3>
+                  <p class="small-text text-secondary mb-3">
                     456 Oak Tree Lane, Austin, TX 78701
                   </p>
                   <div
@@ -728,14 +582,14 @@
                     <div class="d-flex align-items-center gap-1">
                       <img
                         src="./Images/avatar-3.jpg"
-                        alt="John Mitchell"
+                        alt="Michael Chen"
                         class="agent-avatar rounded-circle"
                       />
-                      <span class="agent-name fw-medium">Michael Chen</span>
+                      <span class="small-text fw-medium">Michael Chen</span>
                     </div>
                     <a
                       href="#"
-                      class="btn btn-schedule-tour fw-medium rounded-2 pe-3 ps-3 pt-1 pb-1 border-0"
+                      class="btn btn-tour fw-medium px-3 py-1 border-0"
                       >Schedule Tour</a
                     >
                   </div>
@@ -743,54 +597,35 @@
               </article>
             </div>
           </div>
-
-          <div class="text-center mt-5 mb-4">
+          <div class="text-center my-5">
             <a
               href="#"
-              class="btn btn-view-all text-white fw-bold fs-6 rounded-2 border-0 pe-4 ps-4 pt-3 pb-3 btn-col-1"
-            >
-              View All Properties <i class="fa-solid fa-arrow-right ms-2"></i>
+              class="btn btn-accent t1 text-white fw-bold px-4 py-3 border-0"
+              >View All Properties <i class="fa-solid fa-arrow-right ms-2"> </i>
             </a>
           </div>
         </div>
       </section>
-
-      <!-- ============ SERVICES ============ -->
-
-      <section
-        id="services"
-        class="bg-white py-5"
-        aria-labelledby="services-heading"
-      >
+      <section id="services" class="bg-white py-5" aria-labelledby="what-h">
         <div class="container">
           <div class="text-center mb-5">
-            <span
-              class="section-pill pt-1 pb-1 pe-4 ps-4 rounded-5 fw-bold fs-6 mt-4 mx-auto"
+            <span class="section-pill px-4 py-1 rounded-5 mt-4"
               >What We Offer</span
             >
-            <h2
-              id="services-heading"
-              class="section-title-gradient liner-color fw-bold mt-4"
-            >
+            <h2 id="what-h" class="section-title title-gradient fw-bold mt-4">
               Our Services
             </h2>
-            <p
-              class="section-subtitle text-secondary fs-5 fw-medium mx-auto w-100 w-md-75 w-lg-50"
-            >
+            <p class="section-sub text-secondary fw-medium mx-auto">
               Comprehensive real estate solutions tailored to your needs
             </p>
           </div>
-
-          <!-- Tabs -->
-
           <ul
             class="nav nav-tabs services-tabs gap-2 justify-content-center mb-5"
-            id="servicesTab"
             role="tablist"
           >
             <li class="nav-item" role="presentation">
               <button
-                class="rounded-0 nav-link fs-6 fw-medium text-secondary pe-2 ps-2 pt-3 pb-3 nav-line active"
+                class="nav-link rounded-0 fw-medium text-secondary px-2 py-3 active"
                 id="buying-tab"
                 data-bs-toggle="tab"
                 data-bs-target="#buying-pane"
@@ -799,12 +634,12 @@
                 aria-controls="buying-pane"
                 aria-selected="true"
               >
-                <i class="fa-solid fa-house me-2"></i>Buying
+                <i class="fa-solid fa-house me-2"> </i>Buying
               </button>
             </li>
             <li class="nav-item" role="presentation">
               <button
-                class="nav-link fs-6 fw-medium text-secondary pe-2 ps-2 pt-3 pb-3 rounded-0 nav-line"
+                class="nav-link rounded-0 fw-medium text-secondary px-2 py-3"
                 id="selling-tab"
                 data-bs-toggle="tab"
                 data-bs-target="#selling-pane"
@@ -813,12 +648,12 @@
                 aria-controls="selling-pane"
                 aria-selected="false"
               >
-                <i class="fa-solid fa-dollar-sign me-2"></i>Selling
+                <i class="fa-solid fa-dollar-sign me-2"> </i>Selling
               </button>
             </li>
             <li class="nav-item" role="presentation">
               <button
-                class="nav-link fs-6 fw-medium text-secondary pe-2 ps-2 pt-3 pb-3 rounded-0 nav-line"
+                class="nav-link rounded-0 fw-medium text-secondary px-2 py-3"
                 id="renting-tab"
                 data-bs-toggle="tab"
                 data-bs-target="#renting-pane"
@@ -827,12 +662,12 @@
                 aria-controls="renting-pane"
                 aria-selected="false"
               >
-                <i class="fa-solid fa-key me-2"></i>Renting
+                <i class="fa-solid fa-key me-2"> </i>Renting
               </button>
             </li>
             <li class="nav-item" role="presentation">
               <button
-                class="nav-link fs-6 fw-medium text-secondary pe-2 ps-2 pt-3 pb-3 rounded-0 nav-line"
+                class="nav-link rounded-0 fw-medium text-secondary px-2 py-3"
                 id="investing-tab"
                 data-bs-toggle="tab"
                 data-bs-target="#investing-pane"
@@ -841,12 +676,12 @@
                 aria-controls="investing-pane"
                 aria-selected="false"
               >
-                <i class="fa-regular fa-chart-bar"></i>Investing
+                <i class="fa-solid fa-chart-simple me-2"> </i>Investing
               </button>
             </li>
             <li class="nav-item" role="presentation">
               <button
-                class="nav-link fs-6 fw-medium text-secondary pe-2 ps-2 pt-3 pb-3 rounded-0 nav-line"
+                class="nav-link rounded-0 fw-medium text-secondary px-2 py-3"
                 id="commercial-tab"
                 data-bs-toggle="tab"
                 data-bs-target="#commercial-pane"
@@ -855,44 +690,34 @@
                 aria-controls="commercial-pane"
                 aria-selected="false"
               >
-                <i class="fa-solid fa-building me-2"></i>Commercial
+                <i class="fa-solid fa-building me-2"> </i>Commercial
               </button>
             </li>
           </ul>
-
-          <!-- Tab Panes -->
-
-          <div class="tab-content" id="servicesTabContent">
-            <!-- Buying -->
+          <div class="tab-content">
             <div
-              class="tab-pane fade show active"
+              class="tab-pane fade show active t1"
               id="buying-pane"
               role="tabpanel"
               aria-labelledby="buying-tab"
             >
               <div class="row g-5 align-items-center">
                 <div class="col-lg-6">
-                  <h3 class="fw-bold fs-2 mb-3">Home Buying Made Simple</h3>
-                  <p
-                    class="service-text text-secondary fs-6 fw-semibold mb-4 w-100 w-lg-75"
-                  >
+                  <h3 class="fw-bold fs-4 mb-3">Home Buying Made Simple</h3>
+                  <p class="text-secondary fw-semibold mb-4">
                     Our expert team guides you through every step of the home
                     buying process, from initial search to closing day.
                   </p>
-
                   <ul class="d-flex flex-column gap-4 mb-4 list-unstyled">
                     <li class="d-flex gap-3 align-items-start">
                       <span
-                        class="service-feature-icon icon-color-1 rounded-2 d-flex align-items-center justify-content-center fs-6"
-                        ><i class="fa-solid fa-magnifying-glass"></i
-                      ></span>
+                        class="feature-icon bg-soft text-accent rounded-2 d-flex align-items-center justify-content-center"
+                      >
+                        <i class="fa-solid fa-magnifying-glass"> </i>
+                      </span>
                       <div>
-                        <h4 class="fs-5 fw-bold text-dark mb-2">
-                          Property Search
-                        </h4>
-                        <p
-                          class="fs-6 text-secondary w-100 w-lg-75 fw-semibold"
-                        >
+                        <h4 class="fs-6 fw-bold mb-1">Property Search</h4>
+                        <p class="small text-secondary fw-medium mb-0">
                           Access exclusive listings and get notified of new
                           properties that match your criteria.
                         </p>
@@ -900,16 +725,13 @@
                     </li>
                     <li class="d-flex gap-3 align-items-start">
                       <span
-                        class="service-feature-icon icon-color-1 rounded-2 d-flex align-items-center justify-content-center fs-6"
-                        ><i class="fa-solid fa-calculator"></i
-                      ></span>
+                        class="feature-icon bg-soft text-accent rounded-2 d-flex align-items-center justify-content-center"
+                      >
+                        <i class="fa-solid fa-calculator"> </i>
+                      </span>
                       <div>
-                        <h4 class="fs-5 fw-bold text-dark mb-2">
-                          Financial Planning
-                        </h4>
-                        <p
-                          class="fs-6 text-secondary w-100 w-lg-75 fw-semibold"
-                        >
+                        <h4 class="fs-6 fw-bold mb-1">Financial Planning</h4>
+                        <p class="small text-secondary fw-medium mb-0">
                           Get pre-approved for mortgages and understand your
                           budget with our financial experts.
                         </p>
@@ -917,30 +739,25 @@
                     </li>
                     <li class="d-flex gap-3 align-items-start">
                       <span
-                        class="service-feature-icon icon-color-1 rounded-2 d-flex align-items-center justify-content-center fs-6"
-                        ><i class="fa-solid fa-handshake"></i
-                      ></span>
+                        class="feature-icon bg-soft text-accent rounded-2 d-flex align-items-center justify-content-center"
+                      >
+                        <i class="fa-solid fa-handshake"> </i>
+                      </span>
                       <div>
-                        <h4 class="fs-5 fw-bold text-dark mb-2">
-                          Negotiation Support
-                        </h4>
-                        <p
-                          class="fs-6 text-secondary w-100 w-lg-75 fw-semibold"
-                        >
+                        <h4 class="fs-6 fw-bold mb-1">Negotiation Support</h4>
+                        <p class="small text-secondary fw-medium mb-0">
                           Our skilled negotiators ensure you get the best
                           possible deal on your dream home.
                         </p>
                       </div>
                     </li>
                   </ul>
-
                   <a
                     href="#"
-                    class="btn btn-view-all btn-col-1 mt-2 text-white fw-bold fs-6 rounded-2 border-0 pe-4 ps-4 pt-3 pb-3"
+                    class="btn btn-accent text-white fw-bold px-4 py-3 border-0"
                     >Start Your Search</a
                   >
                 </div>
-
                 <div class="col-lg-6">
                   <figure class="position-relative">
                     <img
@@ -949,11 +766,10 @@
                       alt="Family receiving keys to their new home"
                     />
                     <div
-                      class="service-stat-card service-stat-card-1 position-absolute bg-white rounded-3 p-4"
+                      class="stat-card start position-absolute bg-white rounded-3 p-4"
                     >
-                      <h3 class="service-stat-number-1 fs-4 fw-bold">98%</h3>
-                      <span
-                        class="service-stat-label fs-6 fw-semibold text-secondary"
+                      <h3 class="text-accent fs-4 fw-bold">98%</h3>
+                      <span class="fw-semibold text-secondary"
                         >Success Rate</span
                       >
                     </div>
@@ -961,38 +777,29 @@
                 </div>
               </div>
             </div>
-
-            <!-- Selling -->
-
             <div
-              class="tab-pane fade"
+              class="tab-pane fade t2"
               id="selling-pane"
               role="tabpanel"
               aria-labelledby="selling-tab"
             >
               <div class="row g-5 align-items-center">
                 <div class="col-lg-6">
-                  <h3 class="fw-bold fs-2 mb-3">Maximize Your Home's Value</h3>
-                  <p
-                    class="service-text text-secondary fs-6 fw-semibold mb-4 w-100 w-lg-75"
-                  >
+                  <h3 class="fw-bold fs-4 mb-3">Maximize Your Home's Value</h3>
+                  <p class="text-secondary fw-semibold mb-4">
                     Sell your property quickly and for the best price with our
                     comprehensive marketing strategy and expert guidance.
                   </p>
-
                   <ul class="d-flex flex-column gap-4 mb-4 list-unstyled">
                     <li class="d-flex gap-3 align-items-start">
                       <span
-                        class="service-feature-icon rounded-2 d-flex align-items-center justify-content-center fs-6 icon-color-2"
-                        ><i class="fa-solid fa-chart-line"></i
-                      ></span>
+                        class="feature-icon bg-soft text-accent rounded-2 d-flex align-items-center justify-content-center"
+                      >
+                        <i class="fa-solid fa-chart-line"> </i>
+                      </span>
                       <div>
-                        <h4 class="fs-5 fw-bold text-dark mb-2">
-                          Market Analysis
-                        </h4>
-                        <p
-                          class="fs-6 text-secondary w-100 w-lg-75 fw-semibold"
-                        >
+                        <h4 class="fs-6 fw-bold mb-1">Market Analysis</h4>
+                        <p class="small text-secondary fw-medium mb-0">
                           Get a comprehensive market analysis to price your home
                           competitively.
                         </p>
@@ -1000,16 +807,15 @@
                     </li>
                     <li class="d-flex gap-3 align-items-start">
                       <span
-                        class="service-feature-icon rounded-2 d-flex align-items-center justify-content-center fs-6 icon-color-2"
-                        ><i class="fa-solid fa-camera"></i
-                      ></span>
+                        class="feature-icon bg-soft text-accent rounded-2 d-flex align-items-center justify-content-center"
+                      >
+                        <i class="fa-solid fa-camera"> </i>
+                      </span>
                       <div>
-                        <h4 class="fs-5 fw-bold text-dark mb-2">
+                        <h4 class="fs-6 fw-bold mb-1">
                           Professional Marketing
                         </h4>
-                        <p
-                          class="fs-6 text-secondary w-100 w-lg-75 fw-semibold"
-                        >
+                        <p class="small text-secondary fw-medium mb-0">
                           High-quality photography, virtual tours, and
                           multi-channel marketing campaigns.
                         </p>
@@ -1017,45 +823,37 @@
                     </li>
                     <li class="d-flex gap-3 align-items-start">
                       <span
-                        class="service-feature-icon rounded-2 d-flex align-items-center justify-content-center fs-6 icon-color-2"
-                        ><i class="fa-solid fa-users"></i
-                      ></span>
+                        class="feature-icon bg-soft text-accent rounded-2 d-flex align-items-center justify-content-center"
+                      >
+                        <i class="fa-solid fa-users"> </i>
+                      </span>
                       <div>
-                        <h4 class="fs-5 fw-bold text-dark mb-2">
-                          Buyer Screening
-                        </h4>
-                        <p
-                          class="fs-6 text-secondary w-100 w-lg-75 fw-semibold"
-                        >
+                        <h4 class="fs-6 fw-bold mb-1">Buyer Screening</h4>
+                        <p class="small text-secondary fw-medium mb-0">
                           We pre-qualify buyers to ensure serious inquiries and
                           smooth transactions.
                         </p>
                       </div>
                     </li>
                   </ul>
-
                   <a
                     href="#"
-                    class="btn btn-view-all mt-2 text-white fw-bold fs-6 rounded-2 border-0 pe-4 ps-4 pt-3 pb-3 btn-col-2"
+                    class="btn btn-accent text-white fw-bold px-4 py-3 border-0"
                     >Get Home Valuation</a
                   >
                 </div>
-
                 <div class="col-lg-6">
                   <figure class="position-relative">
                     <img
                       src="./Images/service-img-7.png"
                       class="service-media rounded-3"
-                      alt="Family receiving keys to their new home"
+                      alt="Agent presenting a home valuation"
                     />
                     <div
-                      class="service-stat-card service-stat-card-2 position-absolute bg-white rounded-3 p-4"
+                      class="stat-card end position-absolute bg-white rounded-3 p-4"
                     >
-                      <h3 class="service-stat-number-2 fs-4 fw-bold">
-                        21 days
-                      </h3>
-                      <span
-                        class="service-stat-label fs-6 fw-semibold text-secondary"
+                      <h3 class="text-accent fs-4 fw-bold">21 days</h3>
+                      <span class="fw-semibold text-secondary"
                         >Avg. Time to Sell</span
                       >
                     </div>
@@ -1063,38 +861,29 @@
                 </div>
               </div>
             </div>
-
-            <!-- Renting -->
-
             <div
-              class="tab-pane fade"
+              class="tab-pane fade t3"
               id="renting-pane"
               role="tabpanel"
               aria-labelledby="renting-tab"
             >
               <div class="row g-5 align-items-center">
                 <div class="col-lg-6">
-                  <h3 class="fw-bold fs-2 mb-3">Premium Rental Properties</h3>
-                  <p
-                    class="service-text text-secondary fs-6 fw-semibold mb-4 w-100 w-lg-75"
-                  >
+                  <h3 class="fw-bold fs-4 mb-3">Premium Rental Properties</h3>
+                  <p class="text-secondary fw-semibold mb-4">
                     Find your perfect rental home with our extensive portfolio
                     of quality properties and personalized service.
                   </p>
-
                   <ul class="d-flex flex-column gap-4 mb-4 list-unstyled">
                     <li class="d-flex gap-3 align-items-start">
                       <span
-                        class="service-feature-icon rounded-2 d-flex align-items-center justify-content-center fs-6 icon-color-3"
-                        ><i class="fa-solid fa-map-location-dot"></i
-                      ></span>
+                        class="feature-icon bg-soft text-accent rounded-2 d-flex align-items-center justify-content-center"
+                      >
+                        <i class="fa-solid fa-map-location-dot"> </i>
+                      </span>
                       <div>
-                        <h4 class="fs-5 fw-bold text-dark mb-2">
-                          Prime Locations
-                        </h4>
-                        <p
-                          class="fs-6 text-secondary w-100 w-lg-75 fw-semibold"
-                        >
+                        <h4 class="fs-6 fw-bold mb-1">Prime Locations</h4>
+                        <p class="small text-secondary fw-medium mb-0">
                           Access rentals in the most desirable neighborhoods and
                           communities.
                         </p>
@@ -1102,16 +891,13 @@
                     </li>
                     <li class="d-flex gap-3 align-items-start">
                       <span
-                        class="service-feature-icon rounded-2 d-flex align-items-center justify-content-center fs-6 icon-color-3"
-                        ><i class="fa-solid fa-shield-halved"></i
-                      ></span>
+                        class="feature-icon bg-soft text-accent rounded-2 d-flex align-items-center justify-content-center"
+                      >
+                        <i class="fa-solid fa-shield-halved"> </i>
+                      </span>
                       <div>
-                        <h4 class="fs-5 fw-bold text-dark mb-2">
-                          Verified Properties
-                        </h4>
-                        <p
-                          class="fs-6 text-secondary w-100 w-lg-75 fw-semibold"
-                        >
+                        <h4 class="fs-6 fw-bold mb-1">Verified Properties</h4>
+                        <p class="small text-secondary fw-medium mb-0">
                           All our rental properties are thoroughly inspected and
                           verified for quality.
                         </p>
@@ -1119,44 +905,37 @@
                     </li>
                     <li class="d-flex gap-3 align-items-start">
                       <span
-                        class="service-feature-icon rounded-2 d-flex align-items-center justify-content-center fs-6 icon-color-3"
-                        ><i class="fa-solid fa-screwdriver-wrench"></i
-                      ></span>
+                        class="feature-icon bg-soft text-accent rounded-2 d-flex align-items-center justify-content-center"
+                      >
+                        <i class="fa-solid fa-screwdriver-wrench"> </i>
+                      </span>
                       <div>
-                        <h4 class="fs-5 fw-bold text-dark mb-2">
-                          24/7 Support
-                        </h4>
-                        <p
-                          class="fs-6 text-secondary w-100 w-lg-75 fw-semibold"
-                        >
+                        <h4 class="fs-6 fw-bold mb-1">24/7 Support</h4>
+                        <p class="small text-secondary fw-medium mb-0">
                           Round-the-clock maintenance and tenant support
                           services.
                         </p>
                       </div>
                     </li>
                   </ul>
-
                   <a
                     href="#"
-                    class="btn btn-view-all mt-2 text-white fw-bold fs-6 rounded-2 border-0 pe-4 ps-4 pt-3 pb-3 btn-col-3"
-                  >
-                    Browse Rentals</a
+                    class="btn btn-accent text-white fw-bold px-4 py-3 border-0"
+                    >Browse Rentals</a
                   >
                 </div>
-
                 <div class="col-lg-6">
                   <figure class="position-relative">
                     <img
                       src="./Images/service-img-4.png"
                       class="service-media rounded-3"
-                      alt="Family receiving keys to their new home"
+                      alt="Modern rental apartment interior"
                     />
                     <div
-                      class="service-stat-card service-stat-card-1 position-absolute bg-white rounded-3 p-4"
+                      class="stat-card start position-absolute bg-white rounded-3 p-4"
                     >
-                      <h3 class="service-stat-number-3 fs-4 fw-bold">5,000+</h3>
-                      <span
-                        class="service-stat-label fs-6 fw-semibold text-secondary"
+                      <h3 class="text-accent fs-4 fw-bold">5,000+</h3>
+                      <span class="fw-semibold text-secondary"
                         >Available Rentals</span
                       >
                     </div>
@@ -1164,38 +943,29 @@
                 </div>
               </div>
             </div>
-
-            <!-- Investing -->
-
             <div
-              class="tab-pane fade"
+              class="tab-pane fade t4"
               id="investing-pane"
               role="tabpanel"
               aria-labelledby="investing-tab"
             >
               <div class="row g-5 align-items-center">
                 <div class="col-lg-6">
-                  <h3 class="fw-bold fs-2 mb-3">Real Estate Investment</h3>
-                  <p
-                    class="service-text text-secondary fs-6 fw-semibold mb-4 w-100 w-lg-75"
-                  >
+                  <h3 class="fw-bold fs-4 mb-3">Real Estate Investment</h3>
+                  <p class="text-secondary fw-semibold mb-4">
                     Build wealth through strategic real estate investments with
                     our expert guidance and market insights.
                   </p>
-
                   <ul class="d-flex flex-column gap-4 mb-4 list-unstyled">
                     <li class="d-flex gap-3 align-items-start">
                       <span
-                        class="service-feature-icon rounded-2 d-flex align-items-center justify-content-center fs-6 icon-color-4"
-                        ><i class="fa-solid fa-chart-pie"></i
-                      ></span>
+                        class="feature-icon bg-soft text-accent rounded-2 d-flex align-items-center justify-content-center"
+                      >
+                        <i class="fa-solid fa-chart-pie"> </i>
+                      </span>
                       <div>
-                        <h4 class="fs-5 fw-bold text-dark mb-2">
-                          Portfolio Analysis
-                        </h4>
-                        <p
-                          class="fs-6 text-secondary w-100 w-lg-75 fw-semibold"
-                        >
+                        <h4 class="fs-6 fw-bold mb-1">Portfolio Analysis</h4>
+                        <p class="small text-secondary fw-medium mb-0">
                           Comprehensive analysis of investment opportunities and
                           portfolio optimization.
                         </p>
@@ -1203,16 +973,13 @@
                     </li>
                     <li class="d-flex gap-3 align-items-start">
                       <span
-                        class="service-feature-icon rounded-2 d-flex align-items-center justify-content-center fs-6 icon-color-4"
-                        ><i class="fa-solid fa-money-bill-wave"></i
-                      ></span>
+                        class="feature-icon bg-soft text-accent rounded-2 d-flex align-items-center justify-content-center"
+                      >
+                        <i class="fa-solid fa-money-bill-wave"> </i>
+                      </span>
                       <div>
-                        <h4 class="fs-5 fw-bold text-dark mb-2">
-                          ROI Projections
-                        </h4>
-                        <p
-                          class="fs-6 text-secondary w-100 w-lg-75 fw-semibold"
-                        >
+                        <h4 class="fs-6 fw-bold mb-1">ROI Projections</h4>
+                        <p class="small text-secondary fw-medium mb-0">
                           Detailed return on investment calculations and market
                           forecasting.
                         </p>
@@ -1220,44 +987,37 @@
                     </li>
                     <li class="d-flex gap-3 align-items-start">
                       <span
-                        class="service-feature-icon rounded-2 d-flex align-items-center justify-content-center fs-6 icon-color-4"
-                        ><i class="fa-solid fa-gear"></i
-                      ></span>
+                        class="feature-icon bg-soft text-accent rounded-2 d-flex align-items-center justify-content-center"
+                      >
+                        <i class="fa-solid fa-gear"> </i>
+                      </span>
                       <div>
-                        <h4 class="fs-5 fw-bold text-dark mb-2">
-                          Property Management
-                        </h4>
-                        <p
-                          class="fs-6 text-secondary w-100 w-lg-75 fw-semibold"
-                        >
+                        <h4 class="fs-6 fw-bold mb-1">Property Management</h4>
+                        <p class="small text-secondary fw-medium mb-0">
                           Full-service property management for hands-off
                           investment experience.
                         </p>
                       </div>
                     </li>
                   </ul>
-
                   <a
                     href="#"
-                    class="btn btn-view-all mt-2 text-white fw-bold fs-6 rounded-2 border-0 pe-4 ps-4 pt-3 pb-3 btn-col-4"
-                  >
-                    Explore Investments</a
+                    class="btn btn-accent text-white fw-bold px-4 py-3 border-0"
+                    >Explore Investments</a
                   >
                 </div>
-
                 <div class="col-lg-6">
                   <figure class="position-relative">
                     <img
                       src="./Images/service-img-8.png"
                       class="service-media rounded-3"
-                      alt="Family receiving keys to their new home"
+                      alt="Investor reviewing property returns"
                     />
                     <div
-                      class="service-stat-card service-stat-card-2 position-absolute bg-white rounded-3 p-4"
+                      class="stat-card end position-absolute bg-white rounded-3 p-4"
                     >
-                      <h3 class="service-stat-number-4 fs-4 fw-bold">15%</h3>
-                      <span
-                        class="service-stat-label fs-6 fw-semibold text-secondary"
+                      <h3 class="text-accent fs-4 fw-bold">15%</h3>
+                      <span class="fw-semibold text-secondary"
                         >Avg. Annual ROI</span
                       >
                     </div>
@@ -1265,38 +1025,29 @@
                 </div>
               </div>
             </div>
-
-            <!-- Commercial -->
-
             <div
-              class="tab-pane fade"
+              class="tab-pane fade t5"
               id="commercial-pane"
               role="tabpanel"
               aria-labelledby="commercial-tab"
             >
               <div class="row g-5 align-items-center">
                 <div class="col-lg-6">
-                  <h3 class="fw-bold fs-2 mb-3">Commercial Real Estate</h3>
-                  <p
-                    class="service-text text-secondary fs-6 fw-semibold mb-4 w-100 w-lg-75"
-                  >
+                  <h3 class="fw-bold fs-4 mb-3">Commercial Real Estate</h3>
+                  <p class="text-secondary fw-semibold mb-4">
                     Expert commercial real estate services for businesses,
                     investors, and developers.
                   </p>
-
                   <ul class="d-flex flex-column gap-4 mb-4 list-unstyled">
                     <li class="d-flex gap-3 align-items-start">
                       <span
-                        class="service-feature-icon rounded-2 d-flex align-items-center justify-content-center fs-6 icon-color-5"
-                        ><i class="fa-solid fa-building"></i
-                      ></span>
+                        class="feature-icon bg-soft text-accent rounded-2 d-flex align-items-center justify-content-center"
+                      >
+                        <i class="fa-solid fa-building"> </i>
+                      </span>
                       <div>
-                        <h4 class="fs-5 fw-bold text-dark mb-2">
-                          Office Spaces
-                        </h4>
-                        <p
-                          class="fs-6 text-secondary w-100 w-lg-75 fw-semibold"
-                        >
+                        <h4 class="fs-6 fw-bold mb-1">Office Spaces</h4>
+                        <p class="small text-secondary fw-medium mb-0">
                           Prime office locations for businesses of all sizes and
                           industries.
                         </p>
@@ -1304,16 +1055,13 @@
                     </li>
                     <li class="d-flex gap-3 align-items-start">
                       <span
-                        class="service-feature-icon rounded-2 d-flex align-items-center justify-content-center fs-6 icon-color-5"
-                        ><i class="fa-solid fa-warehouse"></i
-                      ></span>
+                        class="feature-icon bg-soft text-accent rounded-2 d-flex align-items-center justify-content-center"
+                      >
+                        <i class="fa-solid fa-warehouse"> </i>
+                      </span>
                       <div>
-                        <h4 class="fs-5 fw-bold text-dark mb-2">
-                          Industrial Properties
-                        </h4>
-                        <p
-                          class="fs-6 text-secondary w-100 w-lg-75 fw-semibold"
-                        >
+                        <h4 class="fs-6 fw-bold mb-1">Industrial Properties</h4>
+                        <p class="small text-secondary fw-medium mb-0">
                           Warehouses, manufacturing facilities, and distribution
                           centers.
                         </p>
@@ -1321,46 +1069,37 @@
                     </li>
                     <li class="d-flex gap-3 align-items-start">
                       <span
-                        class="service-feature-icon rounded-2 d-flex align-items-center justify-content-center fs-6 icon-color-5"
-                        ><i class="fa-solid fa-store"></i
-                      ></span>
+                        class="feature-icon bg-soft text-accent rounded-2 d-flex align-items-center justify-content-center"
+                      >
+                        <i class="fa-solid fa-store"> </i>
+                      </span>
                       <div>
-                        <h4 class="fs-5 fw-bold text-dark mb-2">
-                          Retail Spaces
-                        </h4>
-                        <p
-                          class="fs-6 text-secondary w-100 w-lg-75 fw-semibold"
-                        >
+                        <h4 class="fs-6 fw-bold mb-1">Retail Spaces</h4>
+                        <p class="small text-secondary fw-medium mb-0">
                           High-traffic retail locations and shopping center
                           opportunities.
                         </p>
                       </div>
                     </li>
                   </ul>
-
                   <a
                     href="#"
-                    class="btn btn-view-all mt-2 text-white fw-bold fs-6 rounded-2 border-0 pe-4 ps-4 pt-3 pb-3 btn-col-5"
-                  >
-                    View Commercial Properties</a
+                    class="btn btn-accent text-white fw-bold px-4 py-3 border-0"
+                    >View Commercial Properties</a
                   >
                 </div>
-
                 <div class="col-lg-6">
                   <figure class="position-relative">
                     <img
                       src="./Images/service-img-5.png"
                       class="service-media rounded-3"
-                      alt="Family receiving keys to their new home"
+                      alt="Modern commercial office building"
                     />
                     <div
-                      class="service-stat-card service-stat-card-1 position-absolute bg-white rounded-3 p-4"
+                      class="stat-card start position-absolute bg-white rounded-3 p-4"
                     >
-                      <h3 class="service-stat-number-5 fs-4 fw-bold">
-                        21 days
-                      </h3>
-                      <span
-                        class="service-stat-label fs-6 fw-semibold text-secondary"
+                      <h3 class="text-accent fs-4 fw-bold">21 days</h3>
+                      <span class="fw-semibold text-secondary"
                         >Avg. Time to Sell</span
                       >
                     </div>
@@ -1371,190 +1110,168 @@
           </div>
         </div>
       </section>
-
-      <!-- ============ TESTIMONIALS ============ -->
-
       <section
         id="testimonials"
         class="section-testimonials mt-5 py-5"
-        aria-labelledby="testimonials-heading"
+        aria-labelledby="client-h"
       >
         <div class="container">
           <div class="text-center mb-5">
-            <span
-              class="section-pill pt-1 pb-1 pe-4 ps-4 rounded-5 fw-bold fs-6 mt-4 mx-auto"
+            <span class="section-pill px-4 py-1 rounded-5 mt-4"
               >Client Stories</span
             >
-            <h2
-              id="testimonials-heading"
-              class="section-title-gradient fw-bold mt-4 text-white"
-            >
+            <h2 id="client-h" class="section-title text-white fw-bold mt-4">
               What Our Clients Say
             </h2>
-            <p
-              class="section-subtitle text-white fs-5 fw-medium mx-auto w-100 w-md-75 w-lg-50"
-            >
+            <p class="section-sub text-white fw-medium mx-auto">
               Hear from satisfied homeowners who found their dream properties
               with EliteHomes
             </p>
           </div>
-
           <div
-            id="testimonialsCarousel"
-            class="carousel slide w-100 w-lg-75 m-auto"
+            id="testi"
+            class="carousel slide mx-auto"
             data-bs-ride="carousel"
+            style="max-width: 1000px"
           >
             <div class="carousel-inner">
               <div class="carousel-item active">
                 <div
-                  class="testimonial-card rounded-3 p-3 p-md-5 mx-auto bg-white"
+                  class="testimonial-card bg-white rounded-3 p-3 p-md-5 mx-auto"
                 >
-                  <div
-                    class="testimonial-rating d-flex align-items-center gap-1 mb-3"
-                  >
-                    <i class="fa-solid fa-star"></i
-                    ><i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i
-                    ><i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <span class="text-secondary fs-6 fw-semibold ms-3"
+                  <div class="stars d-flex align-items-center gap-1 mb-3">
+                    <i class="fa-solid fa-star"> </i>
+                    <i class="fa-solid fa-star"> </i>
+                    <i class="fa-solid fa-star"> </i>
+                    <i class="fa-solid fa-star"> </i>
+                    <i class="fa-solid fa-star"> </i>
+                    <span class="text-secondary fw-semibold ms-3"
                       >5.0 out of 5</span
                     >
                   </div>
-                  <p class="testimonial-text fs-5 mb-3 fw-medium">
-                    "EliteHomes made our home buying experience absolutely
+                  <p class="fs-5 fw-medium mb-3">
+                    &ldquo;EliteHomes made our home buying experience absolutely
                     seamless. Sarah and her team went above and beyond to help
                     us find the perfect family home in Beverly Hills. Their
                     market knowledge and negotiation skills saved us over
-                    $100,000 on our purchase. We couldn't be happier!"
+                    $100,000 on our purchase. We couldn't be happier!&rdquo;
                   </p>
                   <div class="d-flex align-items-center gap-3">
                     <img
                       src="./Images/avatar-7.jpg"
-                      alt="Michael Foster"
+                      alt="Jennifer &amp; Mark Thompson"
                       class="testimonial-avatar rounded-circle"
                     />
                     <div>
-                      <p class="fw-medium fs-6 mb-0">
-                        Jennifer & Mark Thompson
-                      </p>
-                      <p class="text-secondary fs-6 fw-medium mb-0">
+                      <p class="fw-medium mb-0">Jennifer &amp; Mark Thompson</p>
+                      <p class="text-secondary fw-medium mb-0">
                         Beverly Hills Homeowners
                       </p>
-                      <p class="text-secondary fs-6 fw-medium mb-0">
+                      <p class="text-secondary fw-medium mb-0">
                         Purchased $2.8M Family Estate
                       </p>
                     </div>
                   </div>
                 </div>
               </div>
-
               <div class="carousel-item">
                 <div
-                  class="testimonial-card rounded-3 p-3 p-md-5 mx-auto bg-white"
+                  class="testimonial-card bg-white rounded-3 p-3 p-md-5 mx-auto"
                 >
-                  <div
-                    class="testimonial-rating d-flex align-items-center gap-1 mb-3"
-                  >
-                    <i class="fa-solid fa-star"></i
-                    ><i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i
-                    ><i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <span class="text-secondary fs-6 fw-semibold ms-3"
+                  <div class="stars d-flex align-items-center gap-1 mb-3">
+                    <i class="fa-solid fa-star"> </i>
+                    <i class="fa-solid fa-star"> </i>
+                    <i class="fa-solid fa-star"> </i>
+                    <i class="fa-solid fa-star"> </i>
+                    <i class="fa-solid fa-star"> </i>
+                    <span class="text-secondary fw-semibold ms-3"
                       >5.0 out of 5</span
                     >
                   </div>
-                  <p class="testimonial-text fs-5 mb-3 fw-medium">
-                    "As first-time investors, we were nervous about entering the
-                    real estate market. The EliteHomes investment team provided
-                    incredible guidance and helped us build a portfolio that's
-                    already generating 18% annual returns. Their expertise is
-                    unmatched."
+                  <p class="fs-5 fw-medium mb-3">
+                    &ldquo;As first-time investors, we were nervous about
+                    entering the real estate market. The EliteHomes investment
+                    team provided incredible guidance and helped us build a
+                    portfolio that's already generating 18% annual returns.
+                    Their expertise is unmatched.&rdquo;
                   </p>
                   <div class="d-flex align-items-center gap-3">
                     <img
                       src="./Images/avatar-1.jpg"
-                      alt="Michael Foster"
+                      alt="David Rodriguez"
                       class="testimonial-avatar rounded-circle"
                     />
                     <div>
-                      <p class="fw-medium fs-6 mb-0">David Rodriguez</p>
-                      <p class="text-secondary fs-6 fw-medium mb-0">
+                      <p class="fw-medium mb-0">David Rodriguez</p>
+                      <p class="text-secondary fw-medium mb-0">
                         Real Estate Investor
                       </p>
-                      <p class="text-secondary fs-6 fw-medium mb-0">
+                      <p class="text-secondary fw-medium mb-0">
                         $1.2M Investment Portfolio
                       </p>
                     </div>
                   </div>
                 </div>
               </div>
-
               <div class="carousel-item">
                 <div
-                  class="testimonial-card rounded-3 p-3 p-md-5 mx-auto bg-white"
+                  class="testimonial-card bg-white rounded-3 p-3 p-md-5 mx-auto"
                 >
-                  <div
-                    class="testimonial-rating d-flex align-items-center gap-1 mb-3"
-                  >
-                    <i class="fa-solid fa-star"></i
-                    ><i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i
-                    ><i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <span class="text-secondary fs-6 fw-semibold ms-3"
+                  <div class="stars d-flex align-items-center gap-1 mb-3">
+                    <i class="fa-solid fa-star"> </i>
+                    <i class="fa-solid fa-star"> </i>
+                    <i class="fa-solid fa-star"> </i>
+                    <i class="fa-solid fa-star"> </i>
+                    <i class="fa-solid fa-star"> </i>
+                    <span class="text-secondary fw-semibold ms-3"
                       >5.0 out of 5</span
                     >
                   </div>
-                  <p class="testimonial-text fs-5 mb-3 fw-medium">
-                    "Selling our Manhattan penthouse was stress-free thanks to
-                    EliteHomes. They marketed it beautifully, brought qualified
-                    buyers, and we sold for 15% above asking price in just 10
-                    days. Their professional photography and staging made all
-                    the difference."
+                  <p class="fs-5 fw-medium mb-3">
+                    &ldquo;Selling our Manhattan penthouse was stress-free
+                    thanks to EliteHomes. They marketed it beautifully, brought
+                    qualified buyers, and we sold for 15% above asking price in
+                    just 10 days. Their professional photography and staging
+                    made all the difference.&rdquo;
                   </p>
                   <div class="d-flex align-items-center gap-3">
                     <img
                       src="./Images/avatar-6.jpg"
-                      alt="Michael Foster"
+                      alt="Amanda Chen"
                       class="testimonial-avatar rounded-circle"
                     />
                     <div>
-                      <p class="fw-medium fs-6 mb-0">Amanda Chen</p>
-                      <p class="text-secondary fs-6 fw-medium mb-0">
+                      <p class="fw-medium mb-0">Amanda Chen</p>
+                      <p class="text-secondary fw-medium mb-0">
                         Manhattan Seller
                       </p>
-                      <p class="text-secondary fs-6 fw-medium mb-0">
+                      <p class="text-secondary fw-medium mb-0">
                         Sold $3.2M Penthouse
                       </p>
                     </div>
                   </div>
                 </div>
               </div>
-
               <div class="carousel-item">
                 <div
-                  class="testimonial-card rounded-3 p-3 p-md-5 mx-auto bg-white"
+                  class="testimonial-card bg-white rounded-3 p-3 p-md-5 mx-auto"
                 >
-                  <div
-                    class="testimonial-rating d-flex align-items-center gap-1 mb-3"
-                  >
-                    <i class="fa-solid fa-star"></i
-                    ><i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i
-                    ><i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <span class="text-secondary fs-6 fw-semibold ms-3"
+                  <div class="stars d-flex align-items-center gap-1 mb-3">
+                    <i class="fa-solid fa-star"> </i>
+                    <i class="fa-solid fa-star"> </i>
+                    <i class="fa-solid fa-star"> </i>
+                    <i class="fa-solid fa-star"> </i>
+                    <i class="fa-solid fa-star"> </i>
+                    <span class="text-secondary fw-semibold ms-3"
                       >5.0 out of 5</span
                     >
                   </div>
-                  <p class="testimonial-text fs-5 mb-3 fw-medium">
-                    "Our company needed to relocate to a larger office space
-                    quickly. EliteHomes' commercial team found us the perfect
-                    building in downtown Austin with flexible lease terms and
-                    great amenities. They handled everything professionally and
-                    efficiently."
+                  <p class="fs-5 fw-medium mb-3">
+                    &ldquo;Our company needed to relocate to a larger office
+                    space quickly. EliteHomes' commercial team found us the
+                    perfect building in downtown Austin with flexible lease
+                    terms and great amenities. They handled everything
+                    professionally and efficiently.&rdquo;
                   </p>
                   <div class="d-flex align-items-center gap-3">
                     <img
@@ -1563,11 +1280,11 @@
                       class="testimonial-avatar rounded-circle"
                     />
                     <div>
-                      <p class="fw-medium fs-6 mb-0">Michael Foster</p>
-                      <p class="text-secondary fs-6 fw-medium mb-0">
+                      <p class="fw-medium mb-0">Michael Foster</p>
+                      <p class="text-secondary fw-medium mb-0">
                         CEO, TechStart Inc.
                       </p>
-                      <p class="text-secondary fs-6 fw-medium mb-0">
+                      <p class="text-secondary fw-medium mb-0">
                         15,000 sq ft Office Lease
                       </p>
                     </div>
@@ -1575,38 +1292,36 @@
                 </div>
               </div>
             </div>
-
             <button
               class="carousel-control-prev"
               type="button"
-              data-bs-target="#testimonialsCarousel"
+              data-bs-target="#testi"
               data-bs-slide="prev"
             >
               <span
-                class="testimonial-arrow rounded-circle d-flex align-items-center justify-content-center text-white fs-6"
-                ><i class="fa-solid fa-chevron-left"></i
-              ></span>
+                class="testimonial-arrow rounded-circle d-flex align-items-center justify-content-center text-white"
+              >
+                <i class="fa-solid fa-chevron-left"> </i>
+              </span>
               <span class="visually-hidden">Previous</span>
             </button>
             <button
               class="carousel-control-next"
               type="button"
-              data-bs-target="#testimonialsCarousel"
+              data-bs-target="#testi"
               data-bs-slide="next"
             >
               <span
-                class="testimonial-arrow rounded-circle d-flex align-items-center justify-content-center text-white fs-6"
-                ><i class="fa-solid fa-chevron-right"></i
-              ></span>
+                class="testimonial-arrow rounded-circle d-flex align-items-center justify-content-center text-white"
+              >
+                <i class="fa-solid fa-chevron-right"> </i>
+              </span>
               <span class="visually-hidden">Next</span>
             </button>
-
-            <div
-              class="carousel-indicators position-relative mt-4 testimonial-indicators"
-            >
+            <div class="carousel-indicators position-relative mt-4">
               <button
                 type="button"
-                data-bs-target="#testimonialsCarousel"
+                data-bs-target="#testi"
                 data-bs-slide-to="0"
                 class="active"
                 aria-current="true"
@@ -1614,19 +1329,19 @@
               ></button>
               <button
                 type="button"
-                data-bs-target="#testimonialsCarousel"
+                data-bs-target="#testi"
                 data-bs-slide-to="1"
                 aria-label="Slide 2"
               ></button>
               <button
                 type="button"
-                data-bs-target="#testimonialsCarousel"
+                data-bs-target="#testi"
                 data-bs-slide-to="2"
                 aria-label="Slide 3"
               ></button>
               <button
                 type="button"
-                data-bs-target="#testimonialsCarousel"
+                data-bs-target="#testi"
                 data-bs-slide-to="3"
                 aria-label="Slide 4"
               ></button>
@@ -1634,36 +1349,27 @@
           </div>
         </div>
       </section>
-
-      <!-- ============ FAQ ============ -->
-      <section id="faq" class="section-faq py-5" aria-labelledby="faq-heading">
+      <section id="faq" class="bg-gray py-5" aria-labelledby="help-h">
         <div class="container">
           <div class="text-center mb-5">
-            <span
-              class="section-pill pt-1 pb-1 pe-4 ps-4 rounded-5 fw-bold fs-6 mt-4 mx-auto"
+            <span class="section-pill px-4 py-1 rounded-5 mt-4"
               >Help Center</span
             >
-            <h2
-              id="faq-heading"
-              class="section-title-gradient liner-color fw-bold mt-4"
-            >
+            <h2 id="help-h" class="section-title title-gradient fw-bold mt-4">
               Frequently Asked Questions
             </h2>
-            <p
-              class="section-subtitle text-secondary fs-5 fw-medium mx-auto w-100 w-md-75 w-lg-50"
-            >
+            <p class="section-sub text-secondary fw-medium mx-auto">
               Get answers to the most common questions about buying, selling,
               and investing in real estate
             </p>
           </div>
-
-          <div class="accordion faq-accordion mx-auto" id="faqAccordion">
+          <div class="accordion faq-accordion mx-auto" id="faqList">
             <div
-              class="accordion-item rounded-4 border border-1 border-white overflow-hidden mb-4"
+              class="accordion-item rounded-4 border border-white overflow-hidden mb-4"
             >
               <h3>
                 <button
-                  class="accordion-button collapsed fw-bold fs-6 fw-semibold bg-white p-4"
+                  class="accordion-button collapsed fw-semibold bg-white p-4"
                   type="button"
                   data-bs-toggle="collapse"
                   data-bs-target="#faq1"
@@ -1676,9 +1382,9 @@
               <div
                 id="faq1"
                 class="accordion-collapse collapse"
-                data-bs-parent="#faqAccordion"
+                data-bs-parent="#faqList"
               >
-                <div class="p-3 fs-6 fw-semibold">
+                <div class="p-3 fw-semibold">
                   <p>
                     You're likely ready if you have stable income, a manageable
                     debt-to-income ratio, savings for a down payment and closing
@@ -1689,13 +1395,12 @@
                 </div>
               </div>
             </div>
-
             <div
-              class="accordion-item rounded-4 border border-1 border-white overflow-hidden mb-4"
+              class="accordion-item rounded-4 border border-white overflow-hidden mb-4"
             >
               <h3>
                 <button
-                  class="accordion-button collapsed fw-bold fs-6 fw-semibold bg-white p-4"
+                  class="accordion-button collapsed fw-semibold bg-white p-4"
                   type="button"
                   data-bs-toggle="collapse"
                   data-bs-target="#faq2"
@@ -1708,9 +1413,9 @@
               <div
                 id="faq2"
                 class="accordion-collapse collapse"
-                data-bs-parent="#faqAccordion"
+                data-bs-parent="#faqList"
               >
-                <div class="p-3 fs-6 fw-semibold">
+                <div class="p-3 fw-semibold">
                   <p>
                     Spring and early summer (March through June) are
                     traditionally the best times to sell, as buyers are more
@@ -1723,13 +1428,12 @@
                 </div>
               </div>
             </div>
-
             <div
-              class="accordion-item rounded-4 border border-1 border-white overflow-hidden mb-4"
+              class="accordion-item rounded-4 border border-white overflow-hidden mb-4"
             >
               <h3>
                 <button
-                  class="accordion-button collapsed fw-bold fs-6 fw-semibold bg-white p-4"
+                  class="accordion-button collapsed fw-semibold bg-white p-4"
                   type="button"
                   data-bs-toggle="collapse"
                   data-bs-target="#faq3"
@@ -1742,9 +1446,9 @@
               <div
                 id="faq3"
                 class="accordion-collapse collapse"
-                data-bs-parent="#faqAccordion"
+                data-bs-parent="#faqList"
               >
-                <div class="p-3 fs-6 fw-semibold">
+                <div class="p-3 fw-semibold">
                   <p>
                     Your offer should be based on comparable sales in the area,
                     the home's condition, current market conditions, and your
@@ -1756,13 +1460,12 @@
                 </div>
               </div>
             </div>
-
             <div
-              class="accordion-item rounded-4 border border-1 border-white overflow-hidden mb-4"
+              class="accordion-item rounded-4 border border-white overflow-hidden mb-4"
             >
               <h3>
                 <button
-                  class="accordion-button collapsed fw-bold fs-6 fw-semibold bg-white p-4"
+                  class="accordion-button collapsed fw-semibold bg-white p-4"
                   type="button"
                   data-bs-toggle="collapse"
                   data-bs-target="#faq4"
@@ -1775,9 +1478,9 @@
               <div
                 id="faq4"
                 class="accordion-collapse collapse"
-                data-bs-parent="#faqAccordion"
+                data-bs-parent="#faqList"
               >
-                <div class="p-3 fs-6 fw-semibold">
+                <div class="p-3 fw-semibold">
                   <p>
                     Closing costs typically range from 2-5% of the home's
                     purchase price and include fees for loan origination,
@@ -1789,13 +1492,12 @@
                 </div>
               </div>
             </div>
-
             <div
-              class="accordion-item rounded-4 border border-1 border-white overflow-hidden mb-4"
+              class="accordion-item rounded-4 border border-white overflow-hidden mb-4"
             >
               <h3>
                 <button
-                  class="accordion-button collapsed fw-bold fs-6 fw-semibold bg-white p-4"
+                  class="accordion-button collapsed fw-semibold bg-white p-4"
                   type="button"
                   data-bs-toggle="collapse"
                   data-bs-target="#faq5"
@@ -1808,9 +1510,9 @@
               <div
                 id="faq5"
                 class="accordion-collapse collapse"
-                data-bs-parent="#faqAccordion"
+                data-bs-parent="#faqList"
               >
-                <div class="p-3 fs-6 fw-semibold">
+                <div class="p-3 fw-semibold">
                   <p>
                     Yes, absolutely! A professional home inspection typically
                     costs $300-600 but can save you thousands by identifying
@@ -1821,13 +1523,12 @@
                 </div>
               </div>
             </div>
-
             <div
-              class="accordion-item rounded-4 border border-1 border-white overflow-hidden mb-4"
+              class="accordion-item rounded-4 border border-white overflow-hidden mb-4"
             >
               <h3>
                 <button
-                  class="accordion-button collapsed fw-bold fs-6 fw-semibold bg-white p-4"
+                  class="accordion-button collapsed fw-semibold bg-white p-4"
                   type="button"
                   data-bs-toggle="collapse"
                   data-bs-target="#faq6"
@@ -1840,9 +1541,9 @@
               <div
                 id="faq6"
                 class="accordion-collapse collapse"
-                data-bs-parent="#faqAccordion"
+                data-bs-parent="#faqList"
               >
-                <div class="p-3 fs-6 fw-semibold">
+                <div class="p-3 fw-semibold">
                   <p>
                     For buyers, the process typically takes 30-45 days from
                     offer acceptance to closing, though finding the right home
@@ -1855,13 +1556,12 @@
                 </div>
               </div>
             </div>
-
             <div
-              class="accordion-item rounded-4 border border-1 border-white overflow-hidden mb-5"
+              class="accordion-item rounded-4 border border-white overflow-hidden mb-4"
             >
               <h3>
                 <button
-                  class="accordion-button collapsed fw-bold fs-6 fw-semibold bg-white p-4"
+                  class="accordion-button collapsed fw-semibold bg-white p-4"
                   type="button"
                   data-bs-toggle="collapse"
                   data-bs-target="#faq7"
@@ -1875,9 +1575,9 @@
               <div
                 id="faq7"
                 class="accordion-collapse collapse"
-                data-bs-parent="#faqAccordion"
+                data-bs-parent="#faqList"
               >
-                <div class="p-3 fs-6 fw-semibold">
+                <div class="p-3 fw-semibold">
                   <p>
                     We combine cutting-edge technology with personalized
                     service, offering virtual tours, AI-powered property
@@ -1892,204 +1592,171 @@
           </div>
         </div>
       </section>
-
-      <!-- ============ CONTACT ============ -->
-
       <section
-        class="mt-5 py-5 bg-white"
-        aria-labelledby="contact-heading"
         id="contact"
+        class="mt-5 py-5 bg-white"
+        aria-labelledby="contact-h"
       >
         <div class="container">
           <div class="text-center mb-5">
-            <span
-              class="section-pill pt-1 pb-1 pe-4 ps-4 rounded-5 fw-bold fs-6 mt-4 mx-auto"
+            <span class="section-pill px-4 py-1 rounded-5 mt-4"
               >Contact Us</span
             >
             <h2
-              id="contact-heading"
-              class="section-title-gradient liner-color fw-bold mt-4"
+              id="contact-h"
+              class="section-title title-gradient fw-bold mt-4"
             >
               Get In Touch
             </h2>
-            <p
-              class="section-subtitle text-secondary fs-5 fw-medium mx-auto w-100 w-md-75 w-lg-50"
-            >
+            <p class="section-sub text-secondary fw-medium mx-auto">
               Ready to start your real estate journey? Our expert team is here
               to help you every step of the way
             </p>
           </div>
-
-          <!-- Quick contact cards -->
-          <div class="container">
-            <div class="row g-4 mb-5">
-              <div
-                class="col-6 col-lg-3 rounded-4 p-4 contact-quick-card content-card-1"
-              >
+          <div class="row g-4 mb-5">
+            <div class="col-6 col-lg-3">
+              <div class="contact-card hover-lift t1 h-100 rounded-4 p-4">
                 <span
-                  class="contact-quick-icon fs-4 mb-3 text-white d-flex align-items-center justify-content-center rounded-4 contact-quick-icon-1"
-                  ><i class="fa-solid fa-phone"></i
-                ></span>
+                  class="icon-box bg-accent fs-4 mb-3 text-white d-flex align-items-center justify-content-center rounded-4"
+                >
+                  <i class="fa-solid fa-phone"> </i>
+                </span>
                 <h3 class="fs-5 fw-bold mb-3">Call Us</h3>
-                <p class="fs-6 fw-semibold text-secondary mb-3">
+                <p class="fw-semibold text-secondary mb-3">
                   Mon-Fri from 8am to 5pm
                 </p>
                 <a
                   href="tel:+15551234567"
-                  class="contact-quick-link-1 fs-6 fw-semibold text-decoration-none"
+                  class="text-accent fw-semibold text-decoration-none"
                   >+1 (555) 123-4567</a
                 >
               </div>
-
-              <div
-                class="col-6 col-lg-3 rounded-4 p-4 contact-quick-card content-card-2"
-              >
+            </div>
+            <div class="col-6 col-lg-3">
+              <div class="contact-card hover-lift t3 h-100 rounded-4 p-4">
                 <span
-                  class="contact-quick-icon fs-4 mb-3 text-white d-flex align-items-center justify-content-center rounded-4 contact-quick-icon-2"
-                  ><i class="fa-solid fa-envelope"></i
-                ></span>
+                  class="icon-box bg-accent fs-4 mb-3 text-white d-flex align-items-center justify-content-center rounded-4"
+                >
+                  <i class="fa-solid fa-envelope"> </i>
+                </span>
                 <h3 class="fs-5 fw-bold mb-3">Email Us</h3>
-                <p class="fs-6 fw-semibold text-secondary mb-3">
+                <p class="fw-semibold text-secondary mb-3">
                   We'll respond within 24hrs
                 </p>
                 <a
-                  href="tel:+15551234567"
-                  class="contact-quick-link-2 fs-6 fw-semibold text-decoration-none"
+                  href="mailto:info@elitehomes.com"
+                  class="text-accent fw-semibold text-decoration-none"
                   >info@elitehomes.com</a
                 >
               </div>
-
-              <div
-                class="col-6 col-lg-3 rounded-4 p-4 contact-quick-card content-card-3"
-              >
+            </div>
+            <div class="col-6 col-lg-3">
+              <div class="contact-card hover-lift t6 h-100 rounded-4 p-4">
                 <span
-                  class="contact-quick-icon fs-4 mb-3 text-white d-flex align-items-center justify-content-center rounded-4 contact-quick-icon-3"
-                  ><i class="fa-solid fa-location-dot"></i
-                ></span>
-                <h3 class="fs-5 fw-bold mb-3">Visit Usge</h3>
-                <p class="fs-6 fw-semibold text-secondary mb-3">
-                  Come say hello
-                </p>
+                  class="icon-box bg-accent fs-4 mb-3 text-white d-flex align-items-center justify-content-center rounded-4"
+                >
+                  <i class="fa-solid fa-location-dot"> </i>
+                </span>
+                <h3 class="fs-5 fw-bold mb-3">Visit Us</h3>
+                <p class="fw-semibold text-secondary mb-3">Come say hello</p>
                 <a
-                  href="tel:+15551234567"
-                  class="contact-quick-link-3 fs-6 fw-semibold text-decoration-none"
+                  href="#contact"
+                  class="text-accent fw-semibold text-decoration-none"
                   >Beverly Hills, CA</a
                 >
               </div>
-
-              <div
-                class="col-6 col-lg-3 rounded-4 p-4 contact-quick-card content-card-4"
-              >
+            </div>
+            <div class="col-6 col-lg-3">
+              <div class="contact-card hover-lift t5 h-100 rounded-4 p-4">
                 <span
-                  class="contact-quick-icon fs-4 mb-3 text-white d-flex align-items-center justify-content-center rounded-4 contact-quick-icon-4"
-                  ><i class="fa-solid fa-comments"></i
-                ></span>
+                  class="icon-box bg-accent fs-4 mb-3 text-white d-flex align-items-center justify-content-center rounded-4"
+                >
+                  <i class="fa-solid fa-comments"> </i>
+                </span>
                 <h3 class="fs-5 fw-bold mb-3">Live Chat</h3>
-                <p class="fs-6 fw-semibold text-secondary mb-3">
-                  Available 24/7
-                </p>
+                <p class="fw-semibold text-secondary mb-3">Available 24/7</p>
                 <a
-                  href="tel:+15551234567"
-                  class="contact-quick-link-4 fs-6 fw-semibold text-decoration-none"
-                  >Start chatting →</a
+                  href="#contact"
+                  class="text-accent fw-semibold text-decoration-none"
+                  >Start chatting &rarr;</a
                 >
               </div>
             </div>
           </div>
-
-          <!-- Info + Form -->
           <div class="row g-3">
-            <!-- Contact Information -->
             <div class="col-lg-4">
-              <div class="contact-info-card rounded-3 mb-3 p-4">
+              <div class="contact-info-card rounded-3 p-4">
                 <h3 class="fs-4 fw-bold mb-4">Contact Information</h3>
-
                 <ul class="d-flex flex-column gap-3 list-unstyled">
-                  <li class="d-flex gap-2 align-items-start">
+                  <li class="d-flex gap-2 align-items-start t1">
                     <span
-                      class="contact-info-icon contact-quick-link-1 rounded-3 d-flex align-items-center justify-content-center fs-6"
-                      ><i class="fa-solid fa-location-dot"></i
-                    ></span>
+                      class="icon-box sm text-accent rounded-3 d-flex align-items-center justify-content-center"
+                    >
+                      <i class="fa-solid fa-location-dot"> </i>
+                    </span>
                     <div>
-                      <h4 class="contact-info-label fs-6 fw-bold mb-2">
-                        Address
-                      </h4>
-                      <p
-                        class="contact-info-text fw-semibold text-secondary mb-2"
-                      >
+                      <h4 class="fs-6 fw-bold mb-2">Address</h4>
+                      <p class="small-text fw-semibold text-secondary mb-2">
                         1234 Luxury Boulevard
                       </p>
-                      <p class="contact-info-text fw-semibold text-secondary">
+                      <p class="small-text fw-semibold text-secondary">
                         Beverly Hills, CA 90210
                       </p>
                     </div>
                   </li>
-
-                  <li class="d-flex gap-2 align-items-start">
+                  <li class="d-flex gap-2 align-items-start t3">
                     <span
-                      class="contact-info-icon contact-quick-link-2 rounded-3 d-flex align-items-center justify-content-center fs-6"
-                      ><i class="fa-solid fa-phone"></i
-                    ></span>
+                      class="icon-box sm text-accent rounded-3 d-flex align-items-center justify-content-center"
+                    >
+                      <i class="fa-solid fa-phone"> </i>
+                    </span>
                     <div>
-                      <h4 class="contact-info-label fs-6 fw-bold mb-2">
-                        Phone
-                      </h4>
-                      <p
-                        class="contact-info-text fw-semibold text-secondary mb-2"
-                      >
+                      <h4 class="fs-6 fw-bold mb-2">Phone</h4>
+                      <p class="small-text fw-semibold text-secondary mb-2">
                         +1 (555) 123-4567
                       </p>
-                      <p class="contact-info-text fw-semibold text-secondary">
+                      <p class="small-text fw-semibold text-secondary">
                         +1 (555) 987-6543
                       </p>
                     </div>
                   </li>
-
-                  <li class="d-flex gap-2 align-items-start">
+                  <li class="d-flex gap-2 align-items-start t6">
                     <span
-                      class="contact-info-icon contact-quick-link-3 rounded-3 d-flex align-items-center justify-content-center fs-6"
-                      ><i class="fa-solid fa-envelope"></i
-                    ></span>
+                      class="icon-box sm text-accent rounded-3 d-flex align-items-center justify-content-center"
+                    >
+                      <i class="fa-solid fa-envelope"> </i>
+                    </span>
                     <div>
-                      <h4 class="contact-info-label fs-6 fw-bold mb-2">
-                        Email
-                      </h4>
-                      <p
-                        class="contact-info-text fw-semibold text-secondary mb-2"
-                      >
+                      <h4 class="fs-6 fw-bold mb-2">Email</h4>
+                      <p class="small-text fw-semibold text-secondary mb-2">
                         info@elitehomes.com
                       </p>
-                      <p class="contact-info-text fw-semibold text-secondary">
+                      <p class="small-text fw-semibold text-secondary">
                         support@elitehomes.com
                       </p>
                     </div>
                   </li>
-
-                  <li class="d-flex gap-2 align-items-start">
+                  <li class="d-flex gap-2 align-items-start t5">
                     <span
-                      class="contact-info-icon contact-quick-link-4 rounded-3 d-flex align-items-center justify-content-center fs-6"
-                      ><i class="fa-solid fa-clock"></i
-                    ></span>
+                      class="icon-box sm text-accent rounded-3 d-flex align-items-center justify-content-center"
+                    >
+                      <i class="fa-solid fa-clock"> </i>
+                    </span>
                     <div>
-                      <h4 class="contact-info-label fs-6 fw-bold mb-2">
-                        Working Hours
-                      </h4>
-                      <p
-                        class="contact-info-text fw-semibold text-secondary mb-2"
-                      >
+                      <h4 class="fs-6 fw-bold mb-2">Working Hours</h4>
+                      <p class="small-text fw-semibold text-secondary mb-2">
                         Mon-Fri: 8:00 AM - 8:00 PM
                       </p>
-                      <p class="contact-info-text fw-semibold text-secondary">
+                      <p class="small-text fw-semibold text-secondary">
                         Sat-Sun: 9:00 AM - 6:00 PM
                       </p>
                     </div>
                   </li>
                 </ul>
               </div>
-
               <aside class="connect-card rounded-3 text-white p-4 mt-4">
                 <h3 class="fs-5 fw-bold mb-2">Connect With Us</h3>
-                <p class="fs-6 mb-3">
+                <p class="mb-3">
                   Follow us on social media for updates and insights
                 </p>
                 <ul
@@ -2097,123 +1764,113 @@
                 >
                   <li>
                     <a
-                      class="rounded-3 text-white d-flex align-items-center justify-content-center fs-6"
                       href="#"
+                      class="rounded-3 text-white d-flex align-items-center justify-content-center"
                       aria-label="Facebook"
-                      ><i class="fa-brands fa-facebook-f"></i
-                    ></a>
+                    >
+                      <i class="fa-brands fa-facebook-f"> </i>
+                    </a>
                   </li>
                   <li>
                     <a
-                      class="rounded-3 text-white d-flex align-items-center justify-content-center fs-6"
                       href="#"
+                      class="rounded-3 text-white d-flex align-items-center justify-content-center"
                       aria-label="Twitter"
-                      ><i class="fa-brands fa-twitter"></i
-                    ></a>
+                    >
+                      <i class="fa-brands fa-twitter"> </i>
+                    </a>
                   </li>
                   <li>
                     <a
-                      class="rounded-3 text-white d-flex align-items-center justify-content-center fs-6"
                       href="#"
+                      class="rounded-3 text-white d-flex align-items-center justify-content-center"
                       aria-label="Instagram"
-                      ><i class="fa-brands fa-instagram"></i
-                    ></a>
+                    >
+                      <i class="fa-brands fa-instagram"> </i>
+                    </a>
                   </li>
                   <li>
                     <a
-                      class="rounded-3 text-white d-flex align-items-center justify-content-center fs-6"
                       href="#"
+                      class="rounded-3 text-white d-flex align-items-center justify-content-center"
                       aria-label="LinkedIn"
-                      ><i class="fa-brands fa-linkedin-in"></i
-                    ></a>
+                    >
+                      <i class="fa-brands fa-linkedin-in"> </i>
+                    </a>
                   </li>
                   <li>
                     <a
-                      class="rounded-3 text-white d-flex align-items-center justify-content-center fs-6"
                       href="#"
+                      class="rounded-3 text-white d-flex align-items-center justify-content-center"
                       aria-label="YouTube"
-                      ><i class="fa-brands fa-youtube"></i
-                    ></a>
+                    >
+                      <i class="fa-brands fa-youtube"> </i>
+                    </a>
                   </li>
                 </ul>
               </aside>
             </div>
-
-            <!-- Contact Form -->
             <div class="col-lg-8">
-              <div
-                class="contact-form-card rounded-3 h-10 border border-1 border-secondary p-4"
-              >
-                <h3 class="contact-info-title fs-3 fw-bold mb-2">
-                  Send us a message
-                </h3>
-                <p class="fs-6 text-secondary fw-medium mb-4">
+              <div class="rounded-3 border border-secondary p-4">
+                <h3 class="fs-3 fw-bold mb-2">Send us a message</h3>
+                <p class="text-secondary fw-medium mb-4">
                   Fill out the form below and we'll get back to you as soon as
                   possible
                 </p>
-
                 <form>
                   <div class="row g-3 mb-3">
-                    <div class="col-md-6">
-                      <label for="firstName" class="form-label fs-6 fw-bold">
-                        First Name <span class="text-danger">*</span>
+                    <div class="col-12 col-lg-6">
+                      <label for="firstName" class="mb-2 field-label"
+                        >First Name <span class="text-danger">*</span>
                       </label>
                       <input
-                        type="text"
-                        class="form-control search-input border border-2 border-secondary rounded-3 p-3 fs-6"
                         id="firstName"
+                        type="text"
+                        class="form-control field"
                         placeholder="John"
-                        required
                       />
                     </div>
-                    <div class="col-md-6">
-                      <label for="lastName" class="form-label fs-6 fw-bold">
-                        Last Name <span class="text-danger">*</span>
+                    <div class="col-12 col-lg-6">
+                      <label for="lastName" class="mb-2 field-label"
+                        >Last Name <span class="text-danger">*</span>
                       </label>
                       <input
-                        type="text"
-                        class="form-control search-input border border-2 border-secondary rounded-3 p-3 fs-6"
                         id="lastName"
+                        type="text"
+                        class="form-control field"
                         placeholder="Doe"
-                        required
                       />
                     </div>
                   </div>
-
                   <div class="row g-3 mb-3">
-                    <div class="col-md-6">
-                      <label for="emailAddress" class="form-label fs-6 fw-bold">
-                        Email Address <span class="text-danger">*</span>
+                    <div class="col-12 col-lg-6">
+                      <label for="emailAddress" class="mb-2 field-label"
+                        >Email Address <span class="text-danger">*</span>
                       </label>
                       <input
-                        type="email"
-                        class="form-control search-input border border-2 border-secondary rounded-3 p-3 fs-6"
                         id="emailAddress"
+                        type="email"
+                        class="form-control field"
                         placeholder="john@example.com"
-                        required
                       />
                     </div>
-                    <div class="col-md-6">
-                      <label for="phoneNumber" class="form-label fs-6 fw-bold"
+                    <div class="col-12 col-lg-6">
+                      <label for="phoneNumber" class="mb-2 field-label"
                         >Phone Number</label
                       >
                       <input
-                        type="tel"
-                        class="form-control search-input border border-2 border-secondary rounded-3 p-3 fs-6"
                         id="phoneNumber"
+                        type="tel"
+                        class="form-control field"
                         placeholder="+1 (555) 000-0000"
                       />
                     </div>
                   </div>
-
                   <div class="mb-3">
-                    <label for="serviceInterest" class="form-label fs-6 fw-bold"
+                    <label for="serviceInterest" class="mb-2 field-label"
                       >I'm interested in</label
                     >
-                    <select
-                      id="serviceInterest"
-                      class="form-select search-select border border-2 border-secondary rounded-3 p-3 fs-6"
-                    >
+                    <select id="serviceInterest" class="form-select field">
                       <option selected>Select a service</option>
                       <option>Buying a home</option>
                       <option>Selling a home</option>
@@ -2224,50 +1881,36 @@
                       <option>Market consultation</option>
                     </select>
                   </div>
-
                   <div class="mb-3">
-                    <label
-                      for="contactMessage"
-                      class="form-label contact-form-label"
-                    >
-                      Your Message <span class="text-danger">*</span>
+                    <label for="msg" class="mb-2 field-label"
+                      >Your Message <span class="text-danger">*</span>
                     </label>
                     <textarea
-                      id="contactMessage"
-                      class="form-control search-input border border-2 border-secondary rounded-3 p-3 fs-6"
+                      id="msg"
+                      class="form-control field"
                       rows="5"
                       placeholder="Tell us about your real estate needs..."
                       required
                     ></textarea>
                   </div>
-
-                  <div
-                    class="form-check mb-4 contact-form-consent p-3 rounded-3"
-                  >
+                  <div class="form-check consent mb-4 p-3 rounded-3">
                     <input
                       class="form-check-input ms-1"
                       type="checkbox"
-                      id="marketingConsent"
+                      id="consent"
                     />
-                    <label
-                      class="form-check-label ms-2 fs-6"
-                      for="marketingConsent"
+                    <label class="form-check-label ms-2" for="consent"
+                      >I agree to receive marketing communications and updates
+                      from EliteHomes</label
                     >
-                      I agree to receive marketing communications and updates
-                      from EliteHomes
-                    </label>
                   </div>
-
                   <button
                     type="submit"
-                    class="btn btn-search btn-search-2 text-white border-0 rounded-3 p-3 fw-bold fs-6 w-100"
+                    class="btn btn-search text-white border-0 rounded-3 p-3 fw-bold w-100"
                   >
-                    Send Message <i class="fa-solid fa-paper-plane ms-2"></i>
+                    Send Message <i class="fa-solid fa-paper-plane ms-2"> </i>
                   </button>
-
-                  <p
-                    class="fs-6 text-secondary fw-medium text-center mt-3 mb-0"
-                  >
+                  <p class="text-secondary fw-medium text-center mt-3 mb-0">
                     We respect your privacy. Your information will never be
                     shared.
                   </p>
@@ -2278,73 +1921,67 @@
         </div>
       </section>
     </main>
-
-    <!-- ============ footer ============ -->
-
-    <footer class="site-footer text-white fs-6 py-4 mt-4">
+    <footer class="site-footer text-white py-4 mt-4">
       <div class="container-fluid px-4">
         <div class="row align-items-center g-3 mt-2">
           <div class="col-12 col-md-4 text-center text-md-start">
             <p class="fw-bold fs-4 mb-0">EliteHomes</p>
           </div>
-
           <div class="col-12 col-md-4 text-center">
-            <h5 class="fs-6 text-secondary">
+            <p class="text-secondary mb-0">
               &copy; 2025 EliteHomes. All rights reserved.
-            </h5>
+            </p>
           </div>
-
-          <div class="col-12 col-md-4 text-center text-md-end order-md-last">
+          <div class="col-12 col-md-4">
             <ul
-              class="list-unstyled d-flex footer-socials justify-content-center justify-content-md-end gap-3 mb-0 align-items-center"
+              class="list-unstyled d-flex gap-2 mb-0 footer-socials justify-content-center justify-content-md-end"
             >
               <li>
                 <a
-                  class="p-2 text-white rounded-3 fs-6"
                   href="#"
+                  class="rounded-3 text-white d-flex align-items-center justify-content-center"
                   aria-label="Facebook"
-                  ><i class="fa-brands fa-facebook-f"></i
-                ></a>
+                >
+                  <i class="fa-brands fa-facebook-f"> </i>
+                </a>
               </li>
               <li>
                 <a
-                  class="p-2 text-white rounded-3 fs-6"
                   href="#"
+                  class="rounded-3 text-white d-flex align-items-center justify-content-center"
                   aria-label="Twitter"
-                  ><i class="fa-brands fa-twitter"></i
-                ></a>
+                >
+                  <i class="fa-brands fa-twitter"> </i>
+                </a>
               </li>
               <li>
                 <a
-                  class="p-2 text-white rounded-3 fs-6"
                   href="#"
+                  class="rounded-3 text-white d-flex align-items-center justify-content-center"
                   aria-label="Instagram"
-                  ><i class="fa-brands fa-instagram"></i
-                ></a>
+                >
+                  <i class="fa-brands fa-instagram"> </i>
+                </a>
               </li>
               <li>
                 <a
-                  class="p-2 text-white rounded-3 fs-6"
                   href="#"
+                  class="rounded-3 text-white d-flex align-items-center justify-content-center"
                   aria-label="LinkedIn"
-                  ><i class="fa-brands fa-linkedin-in"></i
-                ></a>
+                >
+                  <i class="fa-brands fa-linkedin-in"> </i>
+                </a>
               </li>
             </ul>
           </div>
         </div>
         <hr />
-
-        <p
-          class="footer-tagline mt-3 text-center fs-6 fw-medium text-secondary"
-        >
-          Made with
-          <i class="fa-solid fa-heart footer-heart text-danger"></i> for finding
+        <p class="text-center fw-medium text-secondary mb-0">
+          Made with <i class="fa-solid fa-heart text-danger"> </i> for finding
           your dream home
         </p>
       </div>
     </footer>
-
     <script src="./JS/all.min.js"></script>
     <script src="./JS/bootstrap.bundle.min.js"></script>
   </body>
